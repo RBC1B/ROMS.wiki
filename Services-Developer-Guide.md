@@ -36,7 +36,7 @@ Points to note:
 
 ### Uris
 
-ROMS is primarily a CRUD (Create-Read-Update-Delete) web application. The uris used reflect the same naming convention used by Ruby-on-Rails and other CRUD application frameworks. See the [ruby guidelines[(http://edgeguides.rubyonrails.org/routing.html#resource-routing-the-rails-default) for reference.
+ROMS is primarily a CRUD (Create-Read-Update-Delete) web application. The uris used reflect the same naming convention used by Ruby-on-Rails and other CRUD application frameworks. See the [ruby guidelines](http://edgeguides.rubyonrails.org/routing.html#resource-routing-the-rails-default) for reference.
 
 To interact with widgets:
 
@@ -71,9 +71,9 @@ The controller names, daos and jsp files should reflect the uri naming.
 
 [Maven](http://maven.apache.org/) is a build automation tool. We use it to define how the software gets build, and what dependencies need to be pulled in.
 
-[Hibernate}(http://www.hibernate.org/) is an object-relational mapping (ORM) library. It maps between the database tables and the application classes.
+[Hibernate](http://www.hibernate.org/) is an object-relational mapping (ORM) library. It maps between the database tables and the application classes.
 
-[Spring}(http://rbc1b.github.com/ROMS/www.springsource.org) is an application framework and collection of libararies. These include:
+[Spring](http://rbc1b.github.com/ROMS/www.springsource.org) is an application framework and collection of libararies. These include:
 
 * [Inversion of control container](http://static.springsource.org/spring/docs/3.0.x/reference/beans.html)
 * [Object validation](http://static.springsource.org/spring/docs/3.0.x/reference/validation.html)

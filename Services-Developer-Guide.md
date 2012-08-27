@@ -66,3 +66,25 @@ The controller names, daos and jsp files should reflect the uri naming.
 |/WEB-INF/views/widgets/show.jsp|display a specific widget|
 |/WEB-INF/views/widgets/edit.jsp|edit a specific widget. This may be shared with the create if possible|
 |/WEB-INF/views/widgets/create.jsp|create a new widget. This is required if the view cannot be combined with the edit form|
+
+### Main technologies Used
+
+[Maven](http://maven.apache.org/) is a build automation tool. We use it to define how the software gets build, and what dependencies need to be pulled in.
+
+[Hibernate}(http://www.hibernate.org/) is an object-relational mapping (ORM) library. It maps between the database tables and the application classes.
+
+[Spring}(http://rbc1b.github.com/ROMS/www.springsource.org) is an application framework and collection of libararies. These include:
+
+* [Inversion of control container](http://static.springsource.org/spring/docs/3.0.x/reference/beans.html)
+* [Object validation](http://static.springsource.org/spring/docs/3.0.x/reference/validation.html)
+* [Database transaction management](http://static.springsource.org/spring/docs/3.0.x/reference/transaction.html)
+* [Hibernate/ORM data access](http://static.springsource.org/spring/docs/3.0.x/reference/orm.html)
+* [Model-View-Controller (MVC) framework](http://static.springsource.org/spring/docs/3.0.x/reference/mvc.html)
+* [Authentication and authorisation](http://static.springsource.org/spring-security/site/docs/3.1.x/reference/springsecurity.html)
+
+### Further background reading
+
+* [HTTP](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol). Specifically, understanding the request methods and the response codes.
+* [Post/Redirect/Get](http://en.wikipedia.org/wiki/Post/Redirect/Get) used to prevent multiple form submissions.
+
+

@@ -31,3 +31,38 @@ Points to note:
 * `@Transactional` annotations, used on each routing method. This is picked up by the spring transactional implementation to determine if the change requires data to be read or changed.
 * The ModelMap object passed in as a method parameter on the routing methods is the data that the spring mvc framework passes to the view, so should be populated with the data that needs to be displayed. The view (jsp) is responsible for formatting the model data; the control should not be generating any html formatted strings.
 * The string returned by the routing methods is the path to the view (jsp) file, e.g. `"/widgets/list"`. It call also return a redirect to go to a different uri, e.g. `"redirect:widgets"` to go back to the widgets list.
+
+## Naming Conventions
+
+### Uris
+
+ROMS is primarily a CRUD (Create-Read-Update-Delete) web application. The uris used reflect the same naming convention used by Ruby-on-Rails and other CRUD application frameworks. See the [ruby guidelines[(http://edgeguides.rubyonrails.org/routing.html#resource-routing-the-rails-default) for reference.
+
+To interact with widgets:
+
+|Action|Uri|Description|
+|---|---|---|
+|GET|/widgets|Display the list of widgets|
+|GET|/widgets/:id|Display a specific widget|
+|GET|/widgets/new|Display the form for creating a new widget|
+|POST|/widgets/|Create a new widget|
+|GET|/widgets/:id/edit|Display the form for editing an existing widget|
+|PUT|/widgets/:id|Update a specific widget|
+|DELETE|/widgets/:id|Delete a specific widget|
+
+### Packages and classes
+
+The controller names, daos and jsp files should reflect the uri naming.
+
+* **Package**: uk.org.rbc1b.roms.controller.widget (note: singular widget)
+* **Controller**: WidgetsController - the controller class (plural name)
+* **DAO**: WidgetDao, HibernateWidgetDao - the dao interface and implementation (singular name, reflecting database tables and mapped objects)
+
+### Views
+
+|Path|Description|
+|---|---|
+|/WEB-INF/views/widgets/list.jsp|display list of widgets|
+|/WEB-INF/views/widgets/show.jsp|display a specific widget|
+|/WEB-INF/views/widgets/edit.jsp|edit a specific widget. This may be shared with the create if possible|
+|/WEB-INF/views/widgets/create.jsp|create a new widget. This is required if the view cannot be combined with the edit form|

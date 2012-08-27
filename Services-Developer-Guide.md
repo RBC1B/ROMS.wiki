@@ -1,0 +1,33 @@
+# Services Developer Guide
+
+Please take note of the:
+
+* coding and naming conventions for classes and packages.
+* existing code for exact details of class implementations. This will always be a moving target, so try to be aware of the code others are checking in.
+
+## Steps to creating a new set of pages
+
+1. Create the controller class in the package based on the naming convention, implement the outline handleList method to show a list of objects. Do not populate model attributes yet. Return the expected view path, e.g `"widgets/list"`.
+1. Create the views directory and the list jsp file with dummy data. Boring recommendation: `<h1>Hello widgets world</h1>`
+1. Run the application and make sure the uri is picking up the controller and showing the text you entered in the jsp.
+1. Create any hibernate objects and mapping files if they are not already there.
+1. Create the dao interface class with the `findWidgets()` method. Create the hibernate implementation.
+1. Add the DAO to the controller class, using the @Autowire annotation.
+1. Add the attribute to the model, e.g. `model.addAttribute("widgets", widgetDao.findWidgets());`.
+1. Edit the jsp file to include the toString representation of the list, e.g `${widgets}`.
+1. Run the application and make sure widgets objects are picked up.
+1. Fill in the remaining routing methods, testing each step of the way.
+
+## Controller Classes
+
+The controller class controls the methods of interacting with a specific resource like the widget.
+
+Points to note:
+
+* `@Controller` annotation - required for the spring framework to create an instance of the object when the servlet container (glassfish) starts up.
+* `@RequestMapping` annotation - requred to set up the uri mapping. It is expected that every class will have a class level annotation, e.g. `@RequestMapping("/widgets")`, then method level ones for list display, specific instance display, etc. The `@PathVariable` annotation is used to match variables defined in the request path to method arguments.
+* `@Autowired` annotations, used on any injected dependencies, like the DAO.
+* `@PreAuthorize` annotations, used on each routing method. This is picked up the by the spring security implementation to block users whose ACL does not permit them to see/edit the resource
+* `@Transactional` annotations, used on each routing method. This is picked up by the spring transactional implementation to determine if the change requires data to be read or changed.
+* The ModelMap object passed in as a method parameter on the routing methods is the data that the spring mvc framework passes to the view, so should be populated with the data that needs to be displayed. The view (jsp) is responsible for formatting the model data; the control should not be generating any html formatted strings.
+* The string returned by the routing methods is the path to the view (jsp) file, e.g. `"/widgets/list"`. It call also return a redirect to go to a different uri, e.g. `"redirect:widgets"` to go back to the widgets list.

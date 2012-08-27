@@ -2,13 +2,13 @@
 
 RBC Online Management System for Construction
 
-## Tutorials & Help
+## Developer Guide
 
 * Introduction to RBC LHC IT DEV
-* Development Environment Installation
-* GitHub/Git usage
-* Technology - Services
-* Technology - UI
+* Environment Set-up
+* [Github/Git Usage](Git-Usage)
+* [Services Developer Guide](Services-Developer-Guide)
+* UI Developer Guide
 
 ## Department Structure
 

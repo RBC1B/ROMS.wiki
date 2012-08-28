@@ -1,6 +1,4 @@
-# ROMS
-
-RBC Online Management System for Construction
+# ROMS help pages
 
 ## Developer Guide
 

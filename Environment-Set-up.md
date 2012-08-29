@@ -20,8 +20,27 @@ OE - TBD
 
 ## Glassfish
 
-Glassfish is a Java Application Server that allows us to run our Java Web Applications over the Internet. Yet, Glassfish does more than that. Through the Administration Console, we can set up a connection from the Glassfish Application Server to our MySQL Database Server (see the details above). This is done by means of a Naming Service called JNDI (Java Naming and Directory Interface).
+Glassfish is a Java Application Server that allows us to run our Java Web Applications over the Internet. Yet, Glassfish does more than that. Through the Administration Console, we can set up a connection from the Glassfish Application Server to our MySQL Database Server (we will see how this is done in this section). This is done by means of a Naming Service called JNDI (Java Naming and Directory Interface) using a JDBC connection to the MySQL database (or any other database).
 
 ### What is JNDI?
 
+Put simply, JNDI is a Naming Service that binds services to a specific name. To illustrate this further, the Internet Domain Name System (DNS) maps and translates hostnames of servers to their IP Addresses. Without this, we would have remember the address: 173.194.66.99 for google.com. Far too taxing on our brains! Therefore, DNS binds a hostname (google.com) with the IP Address just given. In the same way, JNDI uses a specified name (can be any name, as long as it is unique) which is bound to a specific service; that service is a JDBC connection, more specifically, a JDBC resource.
+
+### What is a JDBC resource?
+
+JDBC is Java's Database Connectivity which allows us to connect Java applications to a number of databases, including MySQL. 
  
+### Why is JNDI needed?
+
+Our Java Web Applications use the Spring Framework. Our Spring configuration uses a bean, not a Coffee bean, but an XML definition of a Managed Java Object, that uses the JNDI name. This name is then looked up to see which service it is bound to. In the Java Web Application, it is in the applicationContext.xml file as:
+
+<jee:jndi-lookup id="dataSource" jndi-name="jdbc/_roms" />
+
+Note that the Name is 'jdbc/_roms'. The Name is critical. Imagine typing in googley.com instead of google.com.
+
+### Glassfish setup
+
+Now that we have build a foundation, we can go through the steps of configuring your Glassfish environment for JNDI and a JDBC Resource. Hopefully, the following steps will be slightly easier to comprehend.
+
+1. Find the installation directory of the Glassfish application server you are using. (If you are using Linux, the appropriate place this would be is under the directory /opt/glassfishv3/). If you are using Windows, please open your NetBeans application. To the left of the screen, you can a few tabs: 'Projects'; 'Files'; and 'Services'. Under the 'Services' tab, open the Servers tree. You should then see your Glassfish server. Right-click this Glassfish server and click Properties. This will show the installation directory of your Glassfish instance.
+2. 

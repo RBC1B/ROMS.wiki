@@ -48,3 +48,4 @@ Unzip the contents and copy the bin.jar file that is inside the zipped folder.
 3. Paste the bin.jar file to the Glassfish installation directory GLASSFISH_INSTAALL\glassfishv3\glassfish\lib
 4. Back in the NetBeans application, stop the Glassfish server by Right-clicking your Glassfish instance under the 'Services' tab and clicking 'Stop'. After 30 seconds Right-click the Glassfish instance and start it up again.
 5. Go into your Glassfish Administration Console. This can be accessed by using the following URL in your web browser: localhost:4848. 
+6. 

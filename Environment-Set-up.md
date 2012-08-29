@@ -20,7 +20,7 @@ OE - TBD
 
 ## Glassfish
 
-Glassfish is a Java Application Server that allows us to run our Java Web Applications over the Internet. Yet, Glassfish does more than that. Through the Administration Console, we can set up a connection from the Glassfish Application Server to our MySQL Database Server (we will see how this is done in this section). We will look at a Naming Service called JNDI (Java Naming and Directory Interface) using a JDBC connection to the MySQL database (or any other database).
+Glassfish is a Java Application Server that allows us to run our Java Web Applications over the Internet. Yet, Glassfish does more than that. Through the Administration Console, we can set up a connection from the Glassfish Application Server to our MySQL Database Server (we will see how this is done in this section). We will look at a Naming Service called JNDI (Java Naming and Directory Interface) which uses a JDBC connection to the MySQL database (or any other database).
 
 ### What is JNDI?
 

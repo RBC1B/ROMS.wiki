@@ -43,4 +43,8 @@ Note that the Name is 'jdbc/_roms'. The Name is critical. Imagine typing in goog
 Now that we have build a foundation, we can go through the steps of configuring your Glassfish environment for JNDI and a JDBC Resource. Hopefully, the following steps will be slightly easier to comprehend.
 
 1. Find the installation directory of the Glassfish application server you are using. (If you are using Linux, the appropriate place this would be is under the directory /opt/glassfishv3/). If you are using Windows, please open your NetBeans application. To the left of the screen, you can a few tabs: 'Projects'; 'Files'; and 'Services'. Under the 'Services' tab, open the Servers tree. You should then see your Glassfish server. Right-click this Glassfish server and click Properties. This will show the installation directory of your Glassfish instance.
-2. 
+2. Download the MySQL JDBC Connector (bin.jar file) from the MySQL website: http://dev.mysql.com/downloads/connector/j/ 
+Unzip the contents and copy the bin.jar file that is inside the zipped folder.
+3. Paste the bin.jar file to the Glassfish installation directory GLASSFISH_INSTAALL\glassfishv3\glassfish\lib
+4. Back in the NetBeans application, stop the Glassfish server by Right-clicking your Glassfish instance under the 'Services' tab and clicking 'Stop'. After 30 seconds Right-click the Glassfish instance and start it up again.
+5. Go into your Glassfish Administration Console. This can be accessed by using the following URL in your web browser: localhost:4848. 

@@ -16,7 +16,12 @@ OE - TBD
 
 ## MySql
 
-OE - TBD
+* Download the MySql Community Server from http://dev.mysql.com/downloads/mysql/ and install it.
+   * Create a root user, with your password of choice
+* Create the ROMS database by
+   * Open a command window (or terminal window for *nix users)
+   * write `mysql --user root --password < \path\to\rbc1b\roms\database\001.sql`
+
 
 ## Glassfish
 

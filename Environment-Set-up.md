@@ -2,7 +2,7 @@
 
 ## Netbeans IDE
 
-[Netbeans](http://netbeans.org/) is used as our development environment. Download the 'all' version with glassfish application server included.
+[Netbeans](http://netbeans.org/) is used as our development environment. Download the 'all' version with the [Glassfish](http://glassfish.java.net/) web application server included.
 
 Additional configuration
 

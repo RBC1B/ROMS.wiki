@@ -8,7 +8,9 @@ Additional configuration
 
 ### Checkstyle
 
-The [Checkstyle](http://checkstyle.sourceforge.net/) plugin shows code warnings when the Java code does not adhere to our coding standards. To install:
+The [Checkstyle](http://checkstyle.sourceforge.net/) plugin shows code warnings when the Java code does not adhere to our coding standards. 
+
+To install:
 
 * Under the menu `Tools->Plugins` select the `Settings` tab.
 * Add a new source, name="Checkstyle", URL=http://www.sickboy.cz/checkstyle/autoupdate/autoupdate-3.xml

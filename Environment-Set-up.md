@@ -12,7 +12,7 @@ The [Checkstyle](http://checkstyle.sourceforge.net/) plugin shows code warnings 
 
 * Under the menu `Tools->Plugins` select the `Settings` tab.
 * Add a new source, name="Checkstyle", URL=http://www.sickboy.cz/checkstyle/autoupdate/autoupdate-3.xml
-* Under the `Available Plugins` select the two checkstyle plugins
+* Under the `Available Plugins` select the two checkstyle plugins (if not there, click the `Reload Catalog` button.
 
 To configure:
 

@@ -8,7 +8,17 @@ Additional configuration
 
 ### Checkstyle
 
-OE - checkstyle details tbd
+The [Checkstyle](http://checkstyle.sourceforge.net/) plugin shows code warnings when the Java code does not adhere to our coding standards. To install:
+
+* Under the menu `Tools->Plugins` select the `Settings` tab.
+* Add a new source, name="Checkstyle", URL=http://www.sickboy.cz/checkstyle/autoupdate/autoupdate-3.xml
+* Under the `Available Plugins` select the two checkstyle plugins
+
+To configure:
+
+* Under the menu `Tools->Options`, selected the `Checkstyle` tab
+* Check the `Enable Custom Configuration` checkbox
+* Set the config file to the `checkstyle.xml` file found at the root of the ROMS project
 
 ### Code Templates
 

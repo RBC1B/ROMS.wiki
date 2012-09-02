@@ -62,7 +62,22 @@ Now that we have build a foundation, we can go through the steps of configuring 
 1. Find the installation directory of the Glassfish application server you are using. (If you are using Linux, the appropriate place this would be is under the directory /opt/glassfishv3/). If you are using Windows, please open your NetBeans application. To the left of the screen, you can a few tabs: 'Projects'; 'Files'; and 'Services'. Under the 'Services' tab, open the Servers tree. You should then see your Glassfish server. Right-click this Glassfish server and click Properties. This will show the installation directory of your Glassfish instance.
 2. Download the MySQL JDBC Connector (bin.jar file) from the MySQL website: http://dev.mysql.com/downloads/connector/j/ 
 Unzip the contents and copy the bin.jar file that is inside the zipped folder.
-3. Paste the bin.jar file to the Glassfish installation directory GLASSFISH_INSTAALL\glassfishv3\glassfish\lib
+3. Paste the bin.jar file to the Glassfish installation directory GLASSFISH_INSTALL\glassfishv3\glassfish\lib
 4. Back in the NetBeans application, stop the Glassfish server by Right-clicking your Glassfish instance under the 'Services' tab and clicking 'Stop'. After 30 seconds Right-click the Glassfish instance and start it up again.
 5. Go into your Glassfish Administration Console. This can be accessed by using the following URL in your web browser: localhost:4848. 
-6. 
+6. On the left side of the Administration Console, there are a number of options that you can choose. Choose  the option (branch) 'JDBC' and then the sub-option 'Connection Pools'. This opens a table of JDBC Connection Pools. Then, click the 'New' button.
+7. The name of the JDBC connection Pool can be anything (as long as it is unique). For now, let's put the name 'mysqlpool'. The Resource Type should be 'javax.sql.DataSource' (from the Drop-down menu) and the Database Vendor should be selected as 'MySql'. After this, click the 'Next' button.
+8. Check the 'Ping Enabled' check-box. 
+9. Scroll down to the bottom of the page where Additional Properties are listed. The following properties must be set to the correct values: 
+    * URL: jdbc:mysql://localhost:3306/RBC1B
+    * User: This should be the username that you set for your MySQL server instance, e.g. root
+    * Password: This should be set to the password of the username given in the 'User' property above.
+    * DatabaseName: RBC1B
+10. Once the properties have been filled out, click the 'Finish' button. After this click the 'Ping' button to test the connection to the Database. (This should return a successful result).
+11. Back to the left panel on the Administration Console, under the 'JDBC' tree, there is a branch called 'JDBC Resources'. Click this branch. This will show all the JDBC JNDI Resources used by your GlassFish instance.
+12. Click 'New'.
+13. In the 'JNDI Name' option, type the following string: jdbc/_roms
+14. The option 'Pool Name' should be set to the JDBC Connection Pool name that we had set in step 7 (mysqlpool). Click 'OK' to finish.
+
+This completes the JNDI and JDBC Connection settings. Enjoy!! If there are any problems, please have a look at the following article from 2008 (which is very old in the Computing world) http://www.albeesonline.com/blog/2008/08/06/creating-and-configuring-a-mysql-datasource-in-glassfish-application-server/ 
+If this does not help you, then please email me: rahul.singh@blackcrowsys.com.

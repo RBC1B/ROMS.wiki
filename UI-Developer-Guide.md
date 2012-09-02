@@ -22,20 +22,20 @@ How the site will look
 
 # 5: References
 ### Usability
-[UX Booth](http://www.uxbooth.com)
-[Usabilla](http://blog.usabilla.com)
-[Usability](http://www.usabilityblog.com)
-[A List Apart](http://www.alistapart.com)
-[Web Usability](http://webusability-blog.com)
-[Don't Make Me Think](http://www.uxbooth.com/blog/10-usability-lessons-from-steve-krug’s-dont-make-me-think/)
+* [UX Booth](http://www.uxbooth.com)
+* [Usabilla](http://blog.usabilla.com)
+* [Usability](http://www.usabilityblog.com)
+* [A List Apart](http://www.alistapart.com)
+* [Web Usability](http://webusability-blog.com)
+* [Don't Make Me Think](http://www.uxbooth.com/blog/10-usability-lessons-from-steve-krug’s-dont-make-me-think/)
 
 ### Wireframing
-[Wireframes](http://wireframes.linowski.ca)
-[Balsamiq](http://blogs.balsamiq.com/ux/)
-[Six Revisions Guide to Wireframing](http://sixrevisions.com/user-interface/website-wireframing/)
-[35 Wireframing Resources](http://www.noupe.com/design/35-excellent-wireframing-resources.html)
+* [Wireframes](http://wireframes.linowski.ca)
+* [Balsamiq](http://blogs.balsamiq.com/ux/)
+* [Six Revisions Guide to Wireframing](http://sixrevisions.com/user-interface/website-wireframing/)
+* [35 Wireframing Resources](http://www.noupe.com/design/35-excellent-wireframing-resources.html)
 
 ### Style
-[Twitter Bootstrap](http://twitter.github.com/bootstrap/)
-[Data Tables plugin](http://datatables.net)
-[Themes to pinch from](http://datatables.net/styling/themeforest)
+* [Twitter Bootstrap](http://twitter.github.com/bootstrap/)
+* [Data Tables plugin](http://datatables.net)
+* [Themes to pinch from](http://datatables.net/styling/themeforest)

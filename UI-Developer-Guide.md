@@ -8,8 +8,8 @@
 
 # 4: Style
 
-# 4.1 HTML
+## 4.1 HTML
 
-# 4.2 CSS
+## 4.2 CSS
 
 # 5: References

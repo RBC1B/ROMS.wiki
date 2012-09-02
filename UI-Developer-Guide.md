@@ -12,7 +12,7 @@ These diagrams act as a starting point for understanding between Ramindur who ha
 
 Our flow chart should tell us what processes will be called when a user performs an action. It should cover all actions and tell us what views (pages) we need to think about.
 
-Here is an example of a wireframe:
+Here is an example of a flow chart:
 
 ![website flow chart](http://hatchpb.co.uk/wp-content/uploads/2012/09/ecommerce.png)
 

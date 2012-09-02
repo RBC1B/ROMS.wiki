@@ -1,1 +1,0 @@
-This page will explain the process of creating a User Interface or UI.

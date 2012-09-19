@@ -18,6 +18,12 @@ Please take note of the:
 1. Run the application and make sure widgets objects are picked up.
 1. Fill in the remaining routing methods, testing each step of the way.
 
+## Gotchas
+
+### Checkstyle
+
+[Checkstyle](http://checkstyle.sourceforge.net/) enforces coding standards, and can cause the build to break if ignored. If you install the NetBeans plugin, checkstyle violations show up as yellow underlines. If you can't find where in the code you have the violations, look inside the `target/checkstyle-result.xml` file for the complete list.
+
 ## Controller Classes
 
 The controller class controls the methods of interacting with a specific resource like the widget.
@@ -86,5 +92,4 @@ The controller names, daos and jsp files should reflect the uri naming.
 
 * [HTTP](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol). Specifically, understanding the request methods and the response codes.
 * [Post/Redirect/Get](http://en.wikipedia.org/wiki/Post/Redirect/Get) used to prevent multiple form submissions.
-
 

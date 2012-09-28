@@ -28,7 +28,7 @@ The normal steps of usage are:
 1. Make your fantastic changes
 1. Project menu: `git->commit`. Enter the message, check the files to be committed is correct.
 
-At this point the changes are stored in your local repository. Steps 2 and 3 can be repeated if you are not ready to share your code. 
+At this point the changes are stored in your local repository. Steps 1 to 3 can be repeated if you are not ready to share your code. Pulling and merging other changes regularly will make your life easier.
 
 Once you are happy to share your code, under Project menu: `git->remote->push`. Accept the remote (github) url and the master branch. You should be able to see your changes on github, e.g. see https://github.com/RBC1B/ROMS/commits/master
 

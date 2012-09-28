@@ -33,7 +33,7 @@ OE - TBD
 * Create the ROMS database by
    * Open a command window (or terminal window for *nix users)
    * Run the database creation script using: `mysql --user root --password < \path\to\rbc1b\roms\database\001.sql` and enter the root password.
-
+   * Optionally populate some dummy data using `mysql --user root --password < \path\to\rbc1b\roms\database\001-dummy.sql` and enter the root password.
 
 ## Glassfish
 

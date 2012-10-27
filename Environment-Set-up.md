@@ -69,10 +69,10 @@ Unzip the contents and copy the bin.jar file that is inside the zipped folder.
 7. The name of the JDBC connection Pool can be anything (as long as it is unique). For now, let's put the name 'mysqlpool'. The Resource Type should be 'javax.sql.DataSource' (from the Drop-down menu) and the Database Vendor should be selected as 'MySql'. After this, click the 'Next' button.
 8. Check the 'Ping Enabled' check-box. 
 9. Scroll down to the bottom of the page where Additional Properties are listed. The following properties must be set to the correct values: 
-    * URL: jdbc:mysql://localhost:3306/RBC1B
+    * URL: jdbc:mysql://localhost:3306/ROMS
     * User: This should be the username that you set for your MySQL server instance, e.g. root
     * Password: This should be set to the password of the username given in the 'User' property above.
-    * DatabaseName: RBC1B
+    * DatabaseName: ROMS
 10. Once the properties have been filled out, click the 'Finish' button. After this click the 'Ping' button to test the connection to the Database. (This should return a successful result).
 11. Back to the left panel on the Administration Console, under the 'JDBC' tree, there is a branch called 'JDBC Resources'. Click this branch. This will show all the JDBC JNDI Resources used by your GlassFish instance.
 12. Click 'New'.

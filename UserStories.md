@@ -1,14 +1,19 @@
 # Current Stories In Development
 
-| Story | Planned Date | Status | Who |
+<tr><td>**Story**</td><td>**Planned Date**</td><td>**Status**</td><td>**Who**</td></tr>
 
 # Planned Stories
 
-| Story | Planned Date | Status |
+<tr><td>**Story**</td><td>**Planned Date**</td><td>**Status**</td></tr>
+<tr><td>####</td><td>5 Nov 1955</td><td>Created</td></tr>
 
 # Completed Stories
 
-| Story | Planned Date | Completed Date |
+<tr><td>**Story**</td><td>**Planned Date**</td><td>**Completed Date**</td></tr>
+
+# Deployed Stories
+
+<tr><td>**Story**</td><td>**Planned Date**</td><td>**Completed Date**</td></tr>
 
 
 # Guide

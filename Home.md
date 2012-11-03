@@ -16,7 +16,8 @@ TBD
 
 ## Schedule / Stories
 
-TBD
+* [Meetups](/RBC1B/ROMS/wiki/Meetups) - upcoming dates and previous meetup notes
+* [UserStories](/RBC1B/ROMS/wiki/UserStories)
 
 ## Usability
 * [Design Guidelines](/RBC1B/ROMS/wiki/Design Guidelines)

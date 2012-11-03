@@ -1,20 +1,27 @@
 # Current Stories In Development
 
-<tr><td>**Story**</td><td>**Planned Date**</td><td>**Status**</td><td>**Who**</td></tr>
+<table>
+  <tr><td>**Story**</td><td>**Planned Date**</td><td>**Status**</td><td>**Who**</td></tr>
+</table>
 
 # Planned Stories
 
-<tr><td>**Story**</td><td>**Planned Date**</td><td>**Status**</td></tr>
-<tr><td>####</td><td>5 Nov 1955</td><td>Created</td></tr>
+<table>
+  <tr><td>**Story**</td><td>**Planned Date**</td><td>**Status**</td></tr>
+  <tr><td>####</td><td>5 Nov 1955</td><td>Created</td></tr>
+</table>
 
 # Completed Stories
 
-<tr><td>**Story**</td><td>**Planned Date**</td><td>**Completed Date**</td></tr>
+<table>
+  <tr><td>**Story**</td><td>**Planned Date**</td><td>**Completed Date**</td></tr>
+</table>
 
 # Deployed Stories
 
-<tr><td>**Story**</td><td>**Planned Date**</td><td>**Completed Date**</td></tr>
-
+<table>
+  <tr><td>**Story**</td><td>**Planned Date**</td><td>**Completed Date**</td></tr>
+</table>
 
 # Guide
 

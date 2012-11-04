@@ -1,5 +1,7 @@
 # Upcoming dates
 
+* 24th November
+* ? December
 
 # Past meetup minutes
 

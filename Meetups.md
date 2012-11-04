@@ -1,3 +1,5 @@
+8am to 4pm (approx) in Hounslow
+
 # Upcoming dates
 
 * 24th November

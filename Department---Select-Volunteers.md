@@ -1,19 +1,3 @@
-As a Department Overseer I want to select volunteers for projects, based on criteria so that the right mix of volunteers are invited.
-
-Prerequisites
-•	Department is defined.
-•	Project is defined.
-•	Project date has been set.
-•	Project tasks are defined.
-•	Department volunteers and their task skills/levels are defined.
-•	Project is selected.
-
-Acceptance Criteria
-•	Display Volunteers who have task skills matching the requirements.
-o	Volunteer Name (static data, link to Volunteer info, and display photo on hover)
-o	Team (static data, use for geographic division to meet Branch recommendation)
-o	1st trade / 2nd trade
-o	Date last attended
 # As a Department Overseer I want to select volunteers for projects, based on criteria so that the right mix of volunteers are invited
 
 ## Prerequisites

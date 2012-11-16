@@ -14,7 +14,7 @@
 * Team (static data, use for geographic division to meet Branch recommendation).
 * 1st trade / 2nd trade.
 * Date last attended.
-* Date last invited (should this be Last Invitations or Invitation Records – displaying status of date/accepted or date/declined or date/unable-contact or keep-on-hold.
+* Date last invited (should this be Last Invitations or Invitation Records – displaying status of date/accepted or date/declined or date/unable-contact or keep-on-hold?)
 * Task name/skill level (sort by skill level).
 (All column headings to be static information.)
 

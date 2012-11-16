@@ -10,7 +10,7 @@
 * Volunteers to invite are selected.
 
 ### **Acceptance Criteria**
-* Display and save a project invite list (printable with creation date).
+#####Display and save a project invite list (printable with creation date).
 * Volunteer name
 * Volunteer home phone
 * Volunteer mobile no(s)

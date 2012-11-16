@@ -1,6 +1,6 @@
 # As a Department Overseer I want to select volunteers for projects, based on criteria so that the right mix of volunteers are invited.#  
 
-## Prerequisites
+## Prerequisites## 
 * Department is defined.
 * Project is defined.
 * Project date has been set.
@@ -8,9 +8,9 @@
 * Department volunteers and their task skills/levels are defined.
 * Project is selected.
 
-## Acceptance Criteria
+## Acceptance Criteria## 
 
-### Display Volunteers who have task skills matching the requirements.
+### Display Volunteers who have task skills matching the requirements.### 
 * Volunteer Name (static data, link to Volunteer info, and display photo on hover).
 * Team (static data, use for geographic division to meet Branch recommendation).
 * 1st trade / 2nd trade.
@@ -19,14 +19,14 @@
 * Task name/skill level (sort by skill level).
 (All column headings to be static information.)
 
-### Search Volunteers
+### Search Volunteers### 
 * First Name
 * Last Name
 
-### Ability to Filter by Task
+### Ability to Filter by Task### 
 * Display Volunteers for specific task name (sort by skill level)
 
-### Allow selection of volunteers based on skill and training requirements
+### Allow selection of volunteers based on skill and training requirements### 
 * Select tick-box.
 * Define if selected for training.
 * Define dates like to invite (calendar)

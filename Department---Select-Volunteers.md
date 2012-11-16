@@ -1,4 +1,6 @@
-#  As a Department Overseer I want to select volunteers for projects, based on criteria so that the right mix of volunteers are invited
+#  
+
+# As a Department Overseer I want to select volunteers for projects, based on criteria so that the right mix of volunteers are invited
 
 ## Prerequisites
 * Department is defined.

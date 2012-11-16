@@ -1,6 +1,7 @@
 ## As a Department Overseer I want to select volunteers for projects, based on criteria so that the right mix of volunteers are invited  
 
-### **Prerequisites**  
+### **Prerequisites** 
+---- 
 * Department is defined.
 * Project is defined.
 * Project date has been set.
@@ -9,7 +10,7 @@
 * Project is selected.
 
 ### **Acceptance Criteria**
-
+----
 #### Display Volunteers who have task skills matching the requirements. 
 * Volunteer Name (static data, link to Volunteer info, and display photo on hover).
 * Team (static data, use for geographic division to meet Branch recommendation).

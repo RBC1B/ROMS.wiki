@@ -1,7 +1,7 @@
-
 ### Organisation
 * Circuit
 * Congregation
+
 ## Main Users
 Committee Members
 Circuit Overseers
@@ -9,8 +9,10 @@ Secretaries
 Department Heads
 
 ### Kingdom Hall
+
 * List of Kingdom Halls
 * Details of Kingdom Halls
+
 ## Main Users
 Commit* tee Members
 * Circuit Overseers
@@ -18,9 +20,11 @@ Commit* tee Members
 * Department Heads
 
 ### Projects
+
 * Project Coordination
 * Project Design	
 * Up Coming Projects
+
 ## Main Users;
 * Committee Members
 * Department Heads
@@ -32,6 +36,7 @@ Commit* tee Members
 * Emergency Contacts
 * Confidential Information
 Etc.
+
 ## Main Users:
 * Volunteer Department
 

@@ -3,7 +3,7 @@
 # Upcoming dates
 
 * 17th November
-* ? December
+* 24th December
 
 # Past meetup minutes
 

@@ -33,7 +33,7 @@ Department Heads
 
 ## Volunteers
 
-CAUD:
+CRUD:
 * Contact details
 * Emergency Contacts
 * Confidential Information
@@ -43,11 +43,12 @@ Etc.
 * Volunteer Department
 
 Read:
-Contact Details
-Emergency Contacts
-Confidential Information
-Etc.
-CAUD:
+* Contact Details
+* Emergency Contacts
+* Confidential Information
+* Etc.
+
+CRUD:
 * Skills
 * Training
 * Qualifications

@@ -25,19 +25,19 @@ Commit* tee Members
 * Project Design	
 * Up Coming Projects
 
-## Main Users;
+### Main Users;
 * Committee Members
 * Department Heads
 
-### Volunteers
+## Volunteers
 
-### CAUD:
+## CAUD:
 * Contact details
 * Emergency Contacts
 * Confidential Information
 Etc.
 
-## Main Users:
+### Main Users:
 * Volunteer Department
 
 Read:
@@ -50,13 +50,14 @@ CAUD:
 * Training
 * Qualifications
 * Gate List
-## Main Users:
+
+### Main Users:
 * Department Overseers
 * Department Admin
 
 My Profile
 * Change Password
-User
+### User
 
 Log Out
-User
+### User

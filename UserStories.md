@@ -11,7 +11,7 @@
   <tr><td><a href="/RBC1B/ROMS/wiki/Department---Select-Volunteers">Department - Select Volunteers</a></td><td>?</td><td>Created</td></tr>
   <tr><td><a href="/RBC1B/ROMS/wiki/Department---Invite-Volunteers">Department - Invite Volunteers</a></td><td>?</td><td>Created</td></tr>
 <tr><td><a href="/RBC1B/ROMS/wiki/Department---Request-Volunteer-Changes">Department - Request Volunteer Changes</a></td><td>?</td><td>Created</td></tr>
-<tr><td><a href="//ROMS/wiki/Create-site-wide-navigation-bar">Create Main Navigation Bar</a></td><td>?</td><td>Created</td></tr>
+<tr><td><a href="/ROMS/wiki/Create-site-wide-navigation-bar">Create Main Navigation Bar</a></td><td>?</td><td>Created</td></tr>
 </table>
 
 # Completed Stories

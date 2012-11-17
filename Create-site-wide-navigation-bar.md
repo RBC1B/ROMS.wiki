@@ -1,4 +1,4 @@
-# **Acceptance Criteria**
+As a department user I want to update records
 
 ## Organisation
 * Circuit

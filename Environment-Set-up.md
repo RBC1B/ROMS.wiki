@@ -44,19 +44,19 @@ OE - TBD
 2. Copy the bin.jar file into the glassfish lib folder. You can find the glass fish installation folder by: in Netbeans, click in the services tab, under `servers->glassfish` server. `Right click->properties` and read the domains folder.
 4. Make sure the glass fish server is running. (`servers->glassfish server`, `right click->start`).
 5. Go into your Glassfish Administration Console in your browser: [localhost:4848](http://localhost:4848).
-6. On the left side of the Admin Console under Common Tasks: Choose `Resources->JDBC->Connection Pools->New`.
+6. On the left side of the Admin Console under Common Tasks: Choose `Resources->JDBC->Connection Pools`. In the main panel, click `New`.
 7. The name of the JDBC connection Pool is: `mysqlpool`. The Resource Type: `javax.sql.DataSource` (from the Drop-down menu) and the Database Vendor: `MySql`. After this, click: `Next`.
 8. Check the 'Ping Enabled' check-box. 
-9. Scroll down to the bottom of the page where Additional Properties are listed. The following properties must be set to the correct values: 
-    * URL: jdbc:mysql://localhost:3306/ROMS
-    * User: This should be the username that you set for your MySQL server instance, e.g. root
-    * Password: This should be set to the password of the username given in the 'User' property above.
-    * DatabaseName: ROMS
-10. Once the properties have been filled out, click the 'Finish' button. After this click the 'Ping' button to test the connection to the Database. (This should return a successful result).
-11. Back to the left panel on the Administration Console, under the 'JDBC' tree, there is a branch called 'JDBC Resources'. Click this branch. This will show all the JDBC JNDI Resources used by your GlassFish instance.
-12. Click 'New'.
-13. In the 'JNDI Name' option, type the following string: jdbc/_roms
-14. The option 'Pool Name' should be set to the JDBC Connection Pool name that we had set in step 7 (mysqlpool). Click 'OK' to finish.
+9. Set Additional Properties as follows: 
+    * URL: `jdbc:mysql://localhost:3306/ROMS`
+    * User: Username that you set for your MySQL server instance, e.g. root
+    * Password: Password of the username given in the 'User' property above.
+    * DatabaseName: `ROMS`
+10. Click the `Finish->Ping`. Hope it's successful!
+11. On the left of Admin Console: `Resources->JDBC->JDBC Resources`.
+12. Click `New` in main panel.
+13. 'JNDI Name' name option: `jdbc/_roms`
+14. Set 'Pool Name' to `mysqlpool`. Click `OK` to finish.
 
 This completes the JNDI and JDBC Connection settings. Enjoy!! If there are any problems, please have a look at the following article from 2008 (which is very old in the Computing world) http://www.albeesonline.com/blog/2008/08/06/creating-and-configuring-a-mysql-datasource-in-glassfish-application-server/ 
 If this does not help you, then please email me: rahul.singh@blackcrowsys.com.

@@ -1,4 +1,4 @@
-As a department user I want to update records
+As a user I want to update records
 
 ## Organisation
 * Circuit

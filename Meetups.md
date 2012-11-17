@@ -8,3 +8,55 @@
 # Past meetup minutes
 
 ## 27th October 2012
+
+# My Department
+
+## Requirements
+As a department overseer:
+* I need to be able to select volunteers for a project.
+* I need to identify skills needed for a project.
+* I need to select volunteers based on invitation, attendance and skills.
+
+## Volunteers
+The user needs to be able to submit change request to Volunteer Department in order to update records.
+
+As department overseer I want to view volunteer efficiently:
+* Contact
+* Geography
+* Photo
+* Skills
+* Availability
+
+## Contact
+My department information on current system to be merges into one screen - Contact:
+* Volunteer information
+* Department
+* Congregation details
+
+Volunteer department makes changes to volunteer details.
+
+As a department overseer I want to be able to flag volunteer contact detail changes to be updated by Volunteer Desk:
+Free form to make a change request
+New volunteer form to Volunteer Department for:
+* New name (change of marital status)
+* Congregation details changes:
+* Moved 'congregation'
+* Appointment
+* Regular Pioneer
+
+As a department overseer I need to update volunteer skills.  Skills updated by:
+Department Admin
+Training Department
+
+## User Interface Team
+Familiarisation with Twitter Bootstrap (Ben, Steve, Vija, Tina and Janice)
+Gap analysis with Build Assist (Tina and Janice)
+Identify a prototype tool (Ben)
+Document Git Hub Wiki Structure (Rahul)
+Work out solutions to:
+* Volunteer Details
+* My Department
+
+
+
+

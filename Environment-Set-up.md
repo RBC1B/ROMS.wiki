@@ -45,7 +45,7 @@ OE - TBD
 4. Make sure the glass fish server is running. (`servers->glassfish server`, `right click->start`).
 5. Go into your Glassfish Administration Console in your browser: [localhost:4848](http://localhost:4848).
 6. On the left side of the Admin Console under Common Tasks: Choose `Resources->JDBC->Connection Pools->New`.
-7. The name of the JDBC connection Pool can be anything (as long as it is unique). For now, let's put the name 'mysqlpool'. The Resource Type should be 'javax.sql.DataSource' (from the Drop-down menu) and the Database Vendor should be selected as 'MySql'. After this, click the 'Next' button.
+7. The name of the JDBC connection Pool is: `mysqlpool`. The Resource Type: `javax.sql.DataSource` (from the Drop-down menu) and the Database Vendor: `MySql`. After this, click: `Next`.
 8. Check the 'Ping Enabled' check-box. 
 9. Scroll down to the bottom of the page where Additional Properties are listed. The following properties must be set to the correct values: 
     * URL: jdbc:mysql://localhost:3306/ROMS

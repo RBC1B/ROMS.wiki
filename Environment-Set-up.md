@@ -43,8 +43,8 @@ OE - TBD
 1. Download the MySQL JDBC Connector (bin.jar file) from the [MySql website] (http://dev.mysql.com/downloads/connector/j/). Unzip the contents.
 2. Copy the bin.jar file into the glassfish lib folder. You can find the glass fish installation folder by: in Netbeans, click in the services tab, under `servers->glassfish` server. `Right click->properties` and read the domains folder.
 4. Make sure the glass fish server is running. (`servers->glassfish server`, `right click->start`).
-5. Go into your Glassfish Administration Console in your browser. [localhost:4848](http://localhost:4848).
-6. On the left side of the Administration Console, there are a number of options that you can choose. Choose  the option (branch) 'JDBC' and then the sub-option 'Connection Pools'. This opens a table of JDBC Connection Pools. Then, click the 'New' button.
+5. Go into your Glassfish Administration Console in your browser: [localhost:4848](http://localhost:4848).
+6. On the left side of the Admin Console under Common Tasks: Choose `Resources->JDBC->Connection Pools->New`.
 7. The name of the JDBC connection Pool can be anything (as long as it is unique). For now, let's put the name 'mysqlpool'. The Resource Type should be 'javax.sql.DataSource' (from the Drop-down menu) and the Database Vendor should be selected as 'MySql'. After this, click the 'Next' button.
 8. Check the 'Ping Enabled' check-box. 
 9. Scroll down to the bottom of the page where Additional Properties are listed. The following properties must be set to the correct values: 

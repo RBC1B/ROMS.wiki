@@ -1,14 +1,14 @@
-### Organisation
+## Organisation
 * Circuit
 * Congregation
 
-## Main Users
+### Main Users
 Committee Members
 Circuit Overseers
 Secretaries
 Department Heads
 
-### Kingdom Hall
+## Kingdom Hall
 
 * List of Kingdom Halls
 * Details of Kingdom Halls

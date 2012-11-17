@@ -19,6 +19,16 @@
  * Volunteer Details (Janice + VJ)
  * My Department (Janice + VJ)
 
+## 17th November 2012
+
+### Agree priorities
+
+* Person CRUD
+ * UI team to agree ui design for editing person in context of volunteer
+ * Services team to start back end implementation
+* Home page
+ * UI team to agree menu layout
+ * UI team to define homepage contents
 
 # My Department
 

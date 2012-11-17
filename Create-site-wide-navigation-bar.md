@@ -16,7 +16,7 @@ Department Heads
 * Details of Kingdom Halls
 
 ### Main Users
-Commit* tee Members
+* Committee Members
 * Circuit Overseers
 * Secretaries
 * Department Heads

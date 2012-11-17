@@ -38,34 +38,12 @@ OE - TBD
 
 ## Glassfish
 
-Glassfish is a Java Application Server that allows us to run our Java Web Applications over the Internet. Yet, Glassfish does more than that. Through the Administration Console, we can set up a connection from the Glassfish Application Server to our MySQL Database Server (we will see how this is done in this section). We will look at a Naming Service called JNDI (Java Naming and Directory Interface) which uses a JDBC connection to the MySQL database (or any other database).
+[Glassfish](http://glassfish.java.net/) is our web application server. We need to configure our database connection using JDBC (link) though JNDI (link).
 
-### What is JNDI?
-
-Put simply, JNDI is a Naming Service that binds services to a specific name. To illustrate this further, the Internet Domain Name System (DNS) maps and translates hostnames of servers to their IP Addresses. Without this, we would have remember the address: 173.194.66.99 for google.com. Far too taxing on our brains! Therefore, DNS binds a hostname (google.com) with the IP Address just given. In the same way, JNDI uses a specified name (can be any name, as long as it is unique) which is bound to a specific service; that service is a JDBC connection, more specifically, a JDBC resource.
-
-### What is a JDBC resource?
-
-JDBC is Java's Database Connectivity which allows us to connect Java applications to a number of databases, including MySQL. 
- 
-### Why is JNDI needed?
-
-Our Java Web Applications use the Spring Framework. Our Spring configuration uses a bean, not a Coffee bean, but an XML definition of a Managed Java Object, that uses the JNDI name. This name is then looked up to see which service it is bound to. In the Java Web Application, it is in the applicationContext.xml file as:
-
-<jee:jndi-lookup id="dataSource" jndi-name="jdbc/_roms" />
-
-Note that the Name is 'jdbc/_roms'. The Name is critical. Imagine typing in googley.com instead of google.com.
-
-### Glassfish setup
-
-Now that we have build a foundation, we can go through the steps of configuring your Glassfish environment for JNDI and a JDBC Resource. Hopefully, the following steps will be slightly easier to comprehend.
-
-1. Find the installation directory of the Glassfish application server you are using. (If you are using Linux, the appropriate place this would be is under the directory /opt/glassfishv3/). If you are using Windows, please open your NetBeans application. To the left of the screen, you can a few tabs: 'Projects'; 'Files'; and 'Services'. Under the 'Services' tab, open the Servers tree. You should then see your Glassfish server. Right-click this Glassfish server and click Properties. This will show the installation directory of your Glassfish instance.
-2. Download the MySQL JDBC Connector (bin.jar file) from the MySQL website: http://dev.mysql.com/downloads/connector/j/ 
-Unzip the contents and copy the bin.jar file that is inside the zipped folder.
-3. Paste the bin.jar file to the Glassfish installation directory GLASSFISH_INSTALL\glassfishv3\glassfish\lib
-4. Back in the NetBeans application, stop the Glassfish server by Right-clicking your Glassfish instance under the 'Services' tab and clicking 'Stop'. After 30 seconds Right-click the Glassfish instance and start it up again.
-5. Go into your Glassfish Administration Console. This can be accessed by using the following URL in your web browser: localhost:4848. 
+1. Download the MySQL JDBC Connector (bin.jar file) from the [MySql website] (http://dev.mysql.com/downloads/connector/j/). Unzip the contents.
+2. Copy the bin.jar file into the glassfish lib folder. You can find the glass fish installation folder by: in Netbeans, click in the services tab, under servers->glass fish server. Right click->properties and read the domains folder.
+4. Make sure the glass fish server is running. ( servers->glass fish server, right click->start).
+5. Go into your Glassfish Administration Console in your browser. (http://localhost:4848)[localhost:4848].
 6. On the left side of the Administration Console, there are a number of options that you can choose. Choose  the option (branch) 'JDBC' and then the sub-option 'Connection Pools'. This opens a table of JDBC Connection Pools. Then, click the 'New' button.
 7. The name of the JDBC connection Pool can be anything (as long as it is unique). For now, let's put the name 'mysqlpool'. The Resource Type should be 'javax.sql.DataSource' (from the Drop-down menu) and the Database Vendor should be selected as 'MySql'. After this, click the 'Next' button.
 8. Check the 'Ping Enabled' check-box. 

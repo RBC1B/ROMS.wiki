@@ -38,7 +38,7 @@ OE - TBD
 
 ## Glassfish
 
-[Glassfish](http://glassfish.java.net/) is our web application server. We need to configure our database connection using JDBC (link) though JNDI (link).
+[Glassfish](http://glassfish.java.net/) is our web application server. We need to configure our database connection using [JDBC](http://infolab.stanford.edu/~ullman/fcdb/oracle/or-jdbc.html) though [JNDI] (http://www.javaworld.com/jw-01-2000/jw-01-howto.html).
 
 1. Download the MySQL JDBC Connector (bin.jar file) from the [MySql website] (http://dev.mysql.com/downloads/connector/j/). Unzip the contents.
 2. Copy the bin.jar file into the glassfish lib folder. You can find the glass fish installation folder by: in Netbeans, click in the services tab, under `servers->glassfish` server. `Right click->properties` and read the domains folder.

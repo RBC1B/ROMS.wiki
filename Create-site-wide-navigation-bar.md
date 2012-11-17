@@ -13,13 +13,13 @@ Department Heads
 * List of Kingdom Halls
 * Details of Kingdom Halls
 
-## Main Users
+### Main Users
 Commit* tee Members
 * Circuit Overseers
 * Secretaries
 * Department Heads
 
-### Projects
+## Projects
 
 * Project Coordination
 * Project Design	
@@ -57,6 +57,7 @@ CAUD:
 
 My Profile
 * Change Password
+
 ### User
 
 Log Out

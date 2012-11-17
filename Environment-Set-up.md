@@ -57,6 +57,3 @@ OE - TBD
 12. Click `New` in main panel.
 13. 'JNDI Name' name option: `jdbc/_roms`
 14. Set 'Pool Name' to `mysqlpool`. Click `OK` to finish.
-
-This completes the JNDI and JDBC Connection settings. Enjoy!! If there are any problems, please have a look at the following article from 2008 (which is very old in the Computing world) http://www.albeesonline.com/blog/2008/08/06/creating-and-configuring-a-mysql-datasource-in-glassfish-application-server/ 
-If this does not help you, then please email me: rahul.singh@blackcrowsys.com.

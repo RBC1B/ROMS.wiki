@@ -31,7 +31,7 @@ Commit* tee Members
 
 ## Volunteers
 
-## CAUD:
+CAUD:
 * Contact details
 * Emergency Contacts
 * Confidential Information
@@ -55,10 +55,10 @@ CAUD:
 * Department Overseers
 * Department Admin
 
-My Profile
+## My Profile
 * Change Password
 
 ### User
 
-Log Out
+## Log Out
 ### User

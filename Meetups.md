@@ -9,6 +9,17 @@
 
 ## 27th October 2012
 
+### Assigned tasks/responsibilities
+
+* Familiarisation with Twitter Bootstrap (Ben, Steve, Vija, Tina and Janice)
+* Gap analysis with Build Assist (Tina and Janice)
+* Identify a prototype tool (Ben)
+* Document Git Hub Wiki Structure (Rahul)
+* Work out solutions to:
+ * Volunteer Details (Janice + VJ)
+ * My Department (Janice + VJ)
+
+
 # My Department
 
 ## Requirements
@@ -48,14 +59,6 @@ As a department overseer I need to update volunteer skills.  Skills updated by:
 Department Admin
 Training Department
 
-## User Interface Team
-Familiarisation with Twitter Bootstrap (Ben, Steve, Vija, Tina and Janice)
-Gap analysis with Build Assist (Tina and Janice)
-Identify a prototype tool (Ben)
-Document Git Hub Wiki Structure (Rahul)
-Work out solutions to:
-* Volunteer Details
-* My Department
 
 
 

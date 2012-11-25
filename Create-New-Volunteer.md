@@ -33,3 +33,18 @@
 * Trade/profession entry is out of scope
 * Person search uri should be /persons/search?forename=?&surname=, the response should be in JSON containing the full person information including the congregation name. **TBD**: we need to move the congregationId field from the volunteer to the Person table
 * Suggested type ahead implementation http://twitter.github.com/bootstrap/javascript.html#typeahead  . This should be powered by a congregations ajax handler returning JSON data
+
+## Task Breakdown
+
+* Create Hibernate PersonDao to support search - Rahul - DONE
+* Create Person search handler - Oli IN PROGRESS
+* Create new Volunteer edit form display - Oli IN PROGRESS
+* Create new volunteer submit handler - Oli TODO
+* Style edit form - Ben TODO
+* Add date pickers for dates
+* Add Person search form for field 1 
+ * Add javascript on blur & basic popup functionality - Oli TODO
+ * Style person selector popup - Ben TODO
+* Add Person search form for field 6 
+* Create congregation type ahead handler - Rahul TODO
+* Add congregation tyepahead to form

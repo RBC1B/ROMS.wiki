@@ -28,8 +28,8 @@
 ## Implementation Notes
 
 * It is a known trade-off that we don't follow web form best practice for this form. Following the layout of the paper form should make entry checking easier.
-* There is currently no field to indicate the volunteer has checked the box to request they help in disaster relief - TBD: agree to additional field in volunteer table.
+* There is currently no field to indicate the volunteer has checked the box to request they help in disaster relief - **TBD**: agree to additional field in volunteer table.
 * Possible datepickers to play with: http://www.eyecon.ro/bootstrap-datepicker/ or http://jqueryui.com/datepicker/#dropdown-month-year . Ideally, this allows the user to type in the date first since this will be faster for them.
 * Trade/profession entry is out of scope
-* Person search uri should be /persons/search?forename=?&surname=, the response should be in JSON containing the full person information
+* Person search uri should be /persons/search?forename=?&surname=, the response should be in JSON containing the full person information including the congregation name. **TBD**: we need to move the congregationId field from the volunteer to the Person table
 * Suggested type ahead implementation http://twitter.github.com/bootstrap/javascript.html#typeahead  . This should be powered by a congregations ajax handler returning JSON data

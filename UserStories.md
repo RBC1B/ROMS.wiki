@@ -2,7 +2,7 @@
 
 <table>
   <tr><th>Story</th><th>Planned Date</th><th>Status</th><th>Who</th></tr>
-  <tr><td><a href="/RBC1B/ROMS/wiki/Create-New-Volunteer">Create New Volunteer</a></td><td>18/11/2012</td><td>In development</td><td>Oli/Rahul/Ben</tr>
+  <tr><td><a href="/RBC1B/ROMS/wiki/Create-New-Volunteer">Create New Volunteer</a></td><td>18/11/2012</td><td>In development</td><td>Oli/Rahul/Ramon/Ben</tr>
 
 </table>
 

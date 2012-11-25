@@ -2,13 +2,14 @@
 
 <table>
   <tr><th>Story</th><th>Planned Date</th><th>Status</th><th>Who</th></tr>
+  <tr><td><a href="/RBC1B/ROMS/wiki/Create-New-Volunteer">Create New Volunteer</a></td><td>?</td><td>In development</td><td>Oli/Rahul/Ben</tr>
+
 </table>
 
 # Planned Stories
 
 <table>
   <tr><th>Story</th><th>Planned Date</th><th>Status</th></tr>
-  <tr><td><a href="/RBC1B/ROMS/wiki/Create-New-Volunteer">Create New Volunteer</a></td><td>?</td><td>In development</td></tr>
   <tr><td><a href="/RBC1B/ROMS/wiki/Department---Select-Volunteers">Department - Select Volunteers</a></td><td>?</td><td>Created</td></tr>
   <tr><td><a href="/RBC1B/ROMS/wiki/Department---Invite-Volunteers">Department - Invite Volunteers</a></td><td>?</td><td>Created</td></tr>
 <tr><td><a href="/RBC1B/ROMS/wiki/Department---Request-Volunteer-Changes">Department - Request Volunteer Changes</a></td><td>?</td><td>Created</td></tr>

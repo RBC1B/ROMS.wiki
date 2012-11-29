@@ -18,7 +18,7 @@ To install:
 
 To configure:
 
-* Under the menu `Tools->Options`, selected the `Checkstyle` tab
+* Under the menu `Tools->Options`, select the `Miscellaneous` option tab and then the `Checkstyle` tab
 * Check the `Enable Custom Configuration` checkbox
 * Set the config file to the `checkstyle.xml` file found at the root of the ROMS project
 

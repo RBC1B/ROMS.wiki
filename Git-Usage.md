@@ -32,3 +32,9 @@ At this point the changes are stored in your local repository. Steps 1 to 3 can 
 
 Once you are happy to share your code, under Project menu: `git->remote->push`. Accept the remote (github) url and the master branch. You should be able to see your changes on github, e.g. see https://github.com/RBC1B/ROMS/commits/master
 
+## Using Git with Eclipse
+
+ The first step is to install the Git plug-on. To do this, go to Help-> Install New Software ->  Work with:: http://download.eclipse.org/egit/updates -> Click Add -> Name: RBCAttendanceApp Location:http://download.eclipse.org/egit/updates -> Select All -> Click Next -> Download the plug-in
+
+The next step is to pull the Project from github.
+ File -> Import -> Git -> URI -> URI: https://github.com/rs146/RBCAttendanceApp.git -> Enter Git log-in details -> Click Next -> Choose Android Application Project -> Click Next -> Application Name : RBCAttendanceApp -> Finish

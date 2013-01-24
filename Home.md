@@ -17,7 +17,8 @@ TBD
 ## Schedule / Stories
 
 * [Meetups](/RBC1B/ROMS/wiki/Meetups) - upcoming dates and previous meetup notes
-* [UserStories](/RBC1B/ROMS/wiki/UserStories)
+* [User Stories](/RBC1B/ROMS/wiki/UserStories)
+* [Pivotal Tracker Project](https://www.pivotaltracker.com/projects/733829)
 
 ## Usability
 * [Design Guidelines](/RBC1B/ROMS/wiki/Design Guidelines)

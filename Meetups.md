@@ -35,7 +35,7 @@
 ### Agree priorities
 
 * Circuit Overseer change
-  * Add a Circuit Overseer to Circuit information
+  * Add a Circuit Overseer to Circuit information - Done
 
 ## 26th December 2013
 

@@ -2,8 +2,7 @@
 
 # Upcoming dates
 
-* 17th November
-* 24th December
+* 26th January 2013
 
 # Past meetup minutes
 

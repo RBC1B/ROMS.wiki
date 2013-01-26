@@ -41,6 +41,6 @@
 
 ### Agree Requirements
 
-* Edit function on Circuit information
+* Edit function on Circuit information (Ramon & Rahul)
   * Requirements for this function is on [Pivotal Tracker](https://www.pivotaltracker.com/projects/733829)
 

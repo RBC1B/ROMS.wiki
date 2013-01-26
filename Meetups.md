@@ -42,5 +42,5 @@
 ### Agree Requirements
 
 * Edit function on Circuit information
-  * Requirement for this function is on Pivotol
+  * Requirements for this function is on [Pivotal Tracker](https://www.pivotaltracker.com/projects/733829)
 

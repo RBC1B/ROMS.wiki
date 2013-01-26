@@ -39,8 +39,7 @@
 
 ## 26th January 2013
 
-### Agree Requirements
+### Agree Priorities
 
-* Edit function on Circuit information (Ramon & Rahul)
-  * Requirements for this function is on [Pivotal Tracker](https://www.pivotaltracker.com/projects/733829)
+* Agreed to use Pivotal User Stories tool.
 

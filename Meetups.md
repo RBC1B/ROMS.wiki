@@ -29,3 +29,10 @@
 * Home page
  * UI team to agree menu layout
  * UI team to define homepage contents
+
+## 22nd December 2012
+
+### Agree priorities
+
+* Circuit Overseer change
+  * Add a Circuit Overseer to Circuit information

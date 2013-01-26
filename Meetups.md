@@ -37,5 +37,10 @@
 * Circuit Overseer change
   * Add a Circuit Overseer to Circuit information - Done
 
-## 26th December 2013
+## 26th January 2013
+
+### Agree Requirements
+
+* Edit function on Circuit information
+  * Requirement for this function is on Pivotol
 

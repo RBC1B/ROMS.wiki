@@ -19,7 +19,7 @@ TBD
 ## Schedule / Stories
 
 * [Meetups](/RBC1B/ROMS/wiki/Meetups) - upcoming dates and previous meetup notes
-* [Pivotal Tracker Project](https://www.pivotaltracker.com/projects/733829)
+* [Pivotal Tracker Project](https://www.pivotaltracker.com/projects/733829) - track current and planned work
 
 ## Usability
 * [Design Guidelines](/RBC1B/ROMS/wiki/Design Guidelines)

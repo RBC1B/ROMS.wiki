@@ -1,6 +1,8 @@
 # ROMS
 
-RBC Online Management System for Construction
+Regional Building Committee (RBC) Online Management System for Construction
+
+This is a web based volunteer and project management tool used by the RBC.
 
 ## Developer Guide
 
@@ -17,7 +19,6 @@ TBD
 ## Schedule / Stories
 
 * [Meetups](/RBC1B/ROMS/wiki/Meetups) - upcoming dates and previous meetup notes
-* [User Stories](/RBC1B/ROMS/wiki/UserStories)
 * [Pivotal Tracker Project](https://www.pivotaltracker.com/projects/733829)
 
 ## Usability

@@ -31,14 +31,10 @@
 
 ## 22nd December 2012
 
-### Agree priorities
-
 * Circuit Overseer change
   * Add a Circuit Overseer to Circuit information - Done
 
 ## 26th January 2013
-
-### Agree Priorities
 
 * Agreed to use Pivotal User Stories tool.
 

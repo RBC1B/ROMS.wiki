@@ -2,7 +2,7 @@
 
 # Upcoming dates
 
-* 26th January 2013
+* 23rd February 2013 (TBC)
 
 # Past meetup minutes
 

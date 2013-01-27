@@ -10,7 +10,7 @@
 
 ### Assigned tasks/responsibilities
 
-* Familiarisation with Twitter Bootstrap (Ben, Steve, Vija, Tina and Janice)
+* Familiarisation with Twitter Bootstrap (Ben, Steve, Vijay, Tina and Janice)
 * Gap analysis with Build Assist (Tina and Janice)
 * Identify a prototype tool (Ben)
 * Document Git Hub Wiki Structure (Rahul)

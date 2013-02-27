@@ -2,7 +2,7 @@
 
 # Upcoming dates
 
-* 23rd February 2013
+* 30th March 2013 (TBC)
 
 # Past meetup minutes
 
@@ -11,7 +11,6 @@
 ### Assigned tasks/responsibilities
 
 * Familiarisation with Twitter Bootstrap (Ben, Steve, Vijay, Tina and Janice)
-* Gap analysis with Build Assist (Tina and Janice)
 * Identify a prototype tool (Ben)
 * Document Git Hub Wiki Structure (Rahul)
 * Work out solutions to:

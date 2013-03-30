@@ -6,6 +6,10 @@ There are lots of tools and tutorials available for Git.
 
 ## Using Git With Netbeans
 
+### Signing up to GitHub
+
+How to request access to the ROMS repository in Github - BEN READ to write
+
 ### Setting up the project
 
 The Git netbeans plugin should already be installed. If it is not, go to menu: `Tools->Plugins->Available Plugins` and select it.

@@ -2,7 +2,7 @@
 
 # Upcoming dates
 
-* 30th March 2013 - CANCELLED DUE TO REFURB RBC WORK 
+* 27th April 2013 - TBC
 
 # Past meetup minutes
 

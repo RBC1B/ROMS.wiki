@@ -2,7 +2,7 @@
 
 # Upcoming dates
 
-* 27th April 2013 - TBC
+* 27th April 2013
 
 # Past meetup minutes
 

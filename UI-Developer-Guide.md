@@ -1,17 +1,18 @@
 # UI Developer Guide
 
-# Style
+## Goal
+ROMS has to be clear and user friendly. Many users will not be very web-savvy or keen on using computers at all, so this has to be as painless as possible. Wherever we can minimise typing, we should.
 
-How the site will look. The aim of the style is to create a clear, easy-to-read and easy-to-follow page for our users. The style should follow accepted industry standards so people don't have a lot to learn when using the site. Currently ROMS uses style elements that have been copied from [Watchtower Online Library](http://wol.jw.org/en/wol/h/r1/lp-e). We can continue to use these styles or devise new ones. 
+## Technology
 
-It has been suggested that we use style elements from [Twitter Bootstrap](http://twitter.github.com/bootstrap/). This avoids having to code up many different elements (dropdown menus, buttons, typography, columns, responsive design) ourselves.
+We use [Bootstrap](http://twitter.github.io/bootstrap/) (form Twitter) to provide the basic page styling and UI components.
+
+Additional UI functionality is provided by:
+* [JQuery UI](http://jqueryui.com/)
+* [Datatables](http://www.datatables.net/)
 
 
-### HTML
-
-### CSS
-
-# 5: References
+## References
 ### Usability
 * [UX Booth](http://www.uxbooth.com)
 * [Usabilla](http://blog.usabilla.com)
@@ -25,8 +26,3 @@ It has been suggested that we use style elements from [Twitter Bootstrap](http:/
 * [Balsamiq](http://blogs.balsamiq.com/ux/)
 * [Six Revisions Guide to Wireframing](http://sixrevisions.com/user-interface/website-wireframing/)
 * [35 Wireframing Resources](http://www.noupe.com/design/35-excellent-wireframing-resources.html)
-
-### Style
-* [Twitter Bootstrap](http://twitter.github.com/bootstrap/)
-* [Data Tables plugin](http://datatables.net)
-* [Themes to pinch from](http://datatables.net/styling/themeforest)

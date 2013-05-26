@@ -32,9 +32,9 @@ There should be an owner defined for the story. They don't necessarily have to d
 2. Review the user functionality to make sure there is nothing broken or out of place
 3. Review the code to make sure it is clean, spelled correctly, doesn't have unused variables/methods, etc.
 
-Why do all this?
-* For the same reason we are making ROMS - we don't need to ask how you are getting on with a story, we can see
-* Tasks are a good way of doing a little bit of thinking up front to understand how to tackle the changes
+### Why do all this?
+* For the same reason we are making ROMS - we don't need to ask how you are getting on with a story, we can see.
+* Tasks are a good way of doing a little bit of thinking up front to understand how to tackle the changes.
 * The breakdown can be reviewed to make sure the story has been understood and is not missing some critical functionality. 
 * It flags when a story has been underestimated, or under-spec'd.
 * Stories can be shared between people.

@@ -13,15 +13,24 @@ Stories should be slice through, i.e. completing that story in isolation should 
 
 There should be an owner defined for the story. They don't necessarily have to do all the work, but they are responsible for making sure it gets done.
 
-When picking up a story
+### When picking up a story
 
 1. Make sure the owner is defined
 2. Click start
 3. Create tasks for every piece of work needed to meet the acceptance criteria. Often these are split across the layers in the application (database, java, html/css, javascript), but this depends on the acceptance criteria.
 4. If more than one person will work on a story, either assign all the tasks up front (e.g "Create form validation - RS TO DO") or just the initial task each will work on.
-5. When starting a task, change the description from "TO DO" to "IN PROGRESS"
-6. Any git commit comments should be prefixed with the story number in the format [#12345] so they get picked up in the story activity
-7. When completing a task, change the status to "DONE" and check the completed checkbox (the task goes green)
+
+### When Working on a story
+
+1. When starting a task, change the description from "TO DO" to "IN PROGRESS"
+2. Any git commit comments should be prefixed with the story number in the format [#12345] so they get picked up in the story activity
+3. When completing a task, change the status to "DONE" and check the completed checkbox (the task goes green)
+
+### When completing a story
+
+1. Review the acceptance criteria to make sure all have been met
+2. Review the user functionality to make sure there is nothing broken or out of place
+3. Review the code to make sure it is clean, spelled correctly, doesn't have unused variables/methods, etc.
 
 Why do all this?
 * For the same reason we are making ROMS - we don't need to ask how you are getting on with a story, we can see

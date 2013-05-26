@@ -12,14 +12,9 @@ This is a web based volunteer and project management tool used by the RBC.
 * [Services Developer Guide](/RBC1B/ROMS/wiki/Services-Developer-Guide)
 * [UI Developer Guide](/RBC1B/ROMS/wiki/UI-Developer-Guide)
 
-## Department Structure
-
-TBD
 
 ## Schedule / Stories
 
 * [Meetups](/RBC1B/ROMS/wiki/Meetups) - upcoming dates and previous meetup notes
 * [Pivotal Tracker Project](https://www.pivotaltracker.com/projects/733829) - track current and planned work
-
-## Usability
-* [Design Guidelines](/RBC1B/ROMS/wiki/Design Guidelines)
+* [Pivotal Track Usage](/RBC1B/ROMS/wiki/Meetups) - how to use pivotal tracker when adding ROMS functionality

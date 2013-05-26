@@ -17,4 +17,4 @@ This is a web based volunteer and project management tool used by the RBC.
 
 * [Meetups](/RBC1B/ROMS/wiki/Meetups) - upcoming dates and previous meetup notes
 * [Pivotal Tracker Project](https://www.pivotaltracker.com/projects/733829) - track current and planned work
-* [Pivotal Track Usage](/RBC1B/ROMS/wiki/Meetups) - how to use pivotal tracker when adding ROMS functionality
+* [Pivotal Tracker Usage](/RBC1B/ROMS/wiki/Pivotal-Tracker-Usage) - how to use pivotal tracker when adding ROMS functionality

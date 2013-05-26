@@ -5,7 +5,7 @@ ROMS has to be clear and user friendly. Many users will not be very web-savvy or
 
 ## Technology
 
-We use [Bootstrap](http://twitter.github.io/bootstrap/) (form Twitter) to provide the basic page styling and UI components.
+We use [Bootstrap](http://twitter.github.io/bootstrap/) (from Twitter) to provide the basic page styling and UI components.
 
 Additional UI functionality is provided by:
 * [JQuery UI](http://jqueryui.com/)

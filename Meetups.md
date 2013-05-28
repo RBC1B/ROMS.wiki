@@ -39,4 +39,4 @@
 
 ## 25th May 2013
 
-* Assigned out responsibilities in accord with Pivotal tracker User Stories.
+* Assigned out responsibilities/assignments in accord with Pivotal tracker User Stories.

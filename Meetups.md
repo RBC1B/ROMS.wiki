@@ -37,3 +37,6 @@
 
 * Agreed to use Pivotal User Stories tool.
 
+## 25th May 2013
+
+* Assigned out responsibilities in accord with Pivotal tracker User Stories.

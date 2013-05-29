@@ -20,6 +20,9 @@ There should be an owner defined for the story. They don't necessarily have to d
 3. Create tasks for every piece of work needed to meet the acceptance criteria. Often these are split across the layers in the application (database, java, html/css, javascript), but this depends on the acceptance criteria.
 4. If more than one person will work on a story, either assign all the tasks up front (e.g "Create form validation - RS TO DO") or just the initial task each will work on.
 
+At this point, you may spot there are some gaps in the story definition, or things that just don't work.
+If so, before starting, speak to the person who wrote the story to clarify the acceptance criteria.
+
 ### When Working on a story
 
 1. When starting a task, change the description from "TO DO" to "IN PROGRESS"
@@ -38,4 +41,38 @@ There should be an owner defined for the story. They don't necessarily have to d
 * The breakdown can be reviewed to make sure the story has been understood and is not missing some critical functionality. 
 * It flags when a story has been underestimated, or under-spec'd.
 * Stories can be shared between people.
+
+## Testing a Story
+
+Someone who did not develop the story should test it.
+
+### Functional review
+
+* Confirm each of the acceptance criteria has been met
+* Put yourself in the shoes of a user
+** The daft user: is there anything about the page that is confusing or unexpected?
+** The perfectionist: is there anything misaligned, inconsistent or generally less pleasing to the eye than it might be?
+** The hacker: are you able to do things that break the application, causing error messages, etc?
+*** Can you write letters in a field that should only be able to take numbers?
+*** Can you leave mandatory fields unfilled or write text longer than the database allows?
+*** Can you break security restrictions that may apply?
+*** Can you click around enough that the application goes into an invalid state?
+
+For each failure found, create a task in pivotal tracker so it can be recorded and fixed.
+
+### Code Review
+
+* Is the code well formatted?
+** Java should have been formatted
+** HTML should be written so that pairs of tags are indented equally
+* Are there spelling mistakes?
+* Is there any unused code, or stray debug code left lying around? Chunks of commented out code are a fail too.
+* Is there an opportunity to reuse code? Is the implementation consistent with other parts of the application?
+* Has the developer missed a trick to make the code more efficient or less verbose?
+
+Developing code is a learning process for everybody involved. Looking to learn from your colleagues benefits you and improves the quality of the application.
+
+## Signing Off a Story
+
+Once testing is complete, the story should go back to the person who wrote it. This is their last chance to make sure their acceptance criteria has not been misinterpreted.
 

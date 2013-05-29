@@ -75,4 +75,3 @@ Developing code is a learning process for everybody involved. Looking to learn f
 ## Signing Off a Story
 
 Once testing is complete, the story should go back to the person who wrote it. This is their last chance to make sure their acceptance criteria has not been misinterpreted.
-

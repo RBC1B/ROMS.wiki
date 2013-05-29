@@ -52,7 +52,7 @@ Confirm each of the acceptance criteria has been met
 
 Put yourself in the shoes of a user:
 * The daft user: is there anything about the page that is confusing or unexpected?
-* The perfectionist: is there anything misaligned, inconsistent or generally less pleasing to the eye than it might be?
+* The perfectionist: is there anything misaligned, inconsistent or generally less pleasing to the eye than it might be? How does it look in other browsers?
 * The hacker: are you able to do things that break the application, causing error messages, etc?
  * Can you write letters in a field that should only be able to take numbers?
  * Can you leave mandatory fields unfilled or write text longer than the database allows?
@@ -67,6 +67,7 @@ For each failure found, create a task in pivotal tracker so it can be recorded a
  * Java should have been formatted
  * HTML should be written so that pairs of tags are indented equally
 * Are there spelling mistakes?
+* Within reason, does the HTML pass w3c validation?
 * Is there any unused code, or stray debug code left lying around? Chunks of commented out code are a fail too.
 * Is there an opportunity to reuse code? Is the implementation consistent with other parts of the application?
 * Has the developer missed a trick to make the code more efficient or less verbose?

@@ -2,7 +2,7 @@
 
 ## Story Definitions
 
-The title should be in the format "As a <role> I would like <requirement> so that <reason>."
+The title should be in the format "As a {role} I would like {requirement} so that {reason}."
 This is fairly standard agile/scrum; it is a good way to identify the reason for doing something, helping to have the right viewpoint when making design/UI decisions.
 
 The story description should be a list of acceptance criteria. These detail exactly what is required to meet the needs of the user, and should document the requirements enough that the functionality can be tested before handing it back to the requester to make sure it does what they expect it to.

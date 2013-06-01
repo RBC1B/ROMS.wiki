@@ -7,7 +7,7 @@ Please take note of the:
 
 ## Steps to creating a new set of pages
 
-1. Create the controller class in the package based on the naming convention, implement the outline handleList method to show a list of objects. Do not populate model attributes yet. Return the expected view path, e.g `"widgets/list"`.
+1. Create the controller class in the package based on the naming convention, implement the outline showWidgetList method to show a list of objects. Do not populate model attributes yet. Return the expected view path, e.g `"widgets/list"`.
 1. Create the views directory and the list jsp file with dummy data. Boring recommendation: `<h1>Hello widgets world</h1>`
 1. Run the application and make sure the uri is picking up the controller and showing the text you entered in the jsp.
 1. Create any hibernate objects and mapping files if they are not already there.

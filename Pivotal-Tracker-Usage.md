@@ -16,7 +16,7 @@ There should be an owner defined for the story. They don't necessarily have to d
 ### When picking up a story
 
 1. Make sure the owner is defined
-2. Click start
+2. Click **Start**
 3. Create tasks for every piece of work needed to meet the acceptance criteria. Often these are split across the layers in the application (database, java, html/css, javascript), but this depends on the acceptance criteria.
 4. If more than one person will work on a story, either assign all the tasks up front (e.g "Create form validation - RS TO DO") or just the initial task each will work on.
 
@@ -35,6 +35,8 @@ If so, before starting, speak to the person who wrote the story to clarify the a
 2. Review the user functionality to make sure there is nothing broken or out of place
 3. Review the code to make sure it is clean, spelled correctly, doesn't have unused variables/methods, etc.
 
+Once you are happy, click the **Finish** button. Do not click Deliver at this point.
+
 ### Why do all this?
 * For the same reason we are making ROMS - we don't need to ask how you are getting on with a story, we can see.
 * Tasks are a good way of doing a little bit of thinking up front to understand how to tackle the changes.
@@ -45,6 +47,8 @@ If so, before starting, speak to the person who wrote the story to clarify the a
 ## Testing a Story
 
 Someone who did not develop the story should test it.
+
+To start, click the **Deliver** Button, then start the review.
 
 ### Functional review
 
@@ -74,6 +78,11 @@ For each failure found, create a task in pivotal tracker so it can be recorded a
 
 Developing code is a learning process for everybody involved. Looking to learn from your colleagues benefits you and improves the quality of the application.
 
+At this point, if there are failures, the click the **Rejected** button, otherwise it is passed back to the story owner for them to do final checks if they require before signing off.
+
 ## Signing Off a Story
 
-Once testing is complete, the story should go back to the person who wrote it. This is their last chance to make sure their acceptance criteria has not been misinterpreted.
+Once testing is complete, the story should go back to the person who wrote it. This is their last chance to make sure their acceptance criteria has not been misinterpreted. If all is good, click the **Accepted** button - the story is now marked as completed.
+
+See also the [Pivotal Tracker Help](https://www.pivotaltracker.com/help/gettingstarted) for the story workflow.
+

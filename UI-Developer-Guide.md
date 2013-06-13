@@ -3,6 +3,11 @@
 ## Goal
 ROMS has to be clear and user friendly. Many users will not be very web-savvy or keen on using computers at all, so this has to be as painless as possible. Wherever we can minimise typing, we should.
 
+## UI Guidelines
+
+* Use default form layout (labels above input fields) in all forms unless explicit requirements to do otherwise.
+
+
 ## Technology
 
 We use [Bootstrap](http://twitter.github.io/bootstrap/) (from Twitter) to provide the basic page styling and UI components.

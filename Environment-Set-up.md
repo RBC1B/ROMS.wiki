@@ -24,7 +24,7 @@ To configure:
 
 ### Code Templates
 
-OE - TBD
+The organisation and licence (MIT) are built into the maven configuration; Netbeans picks these up automatically, albeit in a buggy way. Apart from that, the encouragement is not to leave your name at the top of the file (default behavior) since that information is available in the VCS.
 
 ## MySql
 

@@ -56,6 +56,8 @@ To interact with widgets:
 |PUT|/widgets/:id|Update a specific widget|
 |DELETE|/widgets/:id|Delete a specific widget|
 
+Urls should use dash separated names, e.g. /green-widgets/.
+
 ### Packages and classes
 
 The controller names, daos and jsp files should reflect the uri naming.

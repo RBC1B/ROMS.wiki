@@ -57,3 +57,25 @@ The organisation and licence (MIT) are built into the maven configuration; Netbe
 12. Click `New` in main panel.
 13. 'JNDI Name' name option: `jdbc/_roms`
 14. Set 'Pool Name' to `mysqlpool`. Click `OK` to finish.
+
+Update: The emailing system setup using JNDI via the GlassFish admin console.
+
+1. Click on the JavaMail Sessions on the left-side of the admin console and then click on `New…`.
+2. Set the following Properties to the corresponding values:
+    *  JNDI Name: `mail/EdificeMail`
+    *  Mail Host: `smtp.gmail.com`
+    *  Default User: Use the gmail account
+    *  Default Sender Address: < Same as default user above>
+    *  Description: <Any comments you want to add>
+    *  Status: Enabled
+    *  Store Protocol: `imap`
+    *  Store Protocol class: `com.sun.mail.imap.IMAPSTore`
+    *  Transport Protocol: `smtp`
+    *  Transport Protocol Class: `com.sun.mail.smtp.SMTPTransport`
+3. Add the additional properties by clicking on the "Add Property" button:
+    *  mail.smtp.socketFactory.class: `javax.net.ssl.SSLSocketFactory`
+    *  mail.smtp.password: the password for the gmail account
+    *  mail.smtp.auth: `true`
+    *  mail.smtp.socketFactory.fallback: `false`
+    *  mail.smtp.port: `465`
+    *  mail.smtp.socketFactory.port: `465`

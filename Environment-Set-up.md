@@ -58,7 +58,7 @@ The organisation and licence (MIT) are built into the maven configuration; Netbe
 13. 'JNDI Name' name option: `jdbc/_roms`
 14. Set 'Pool Name' to `mysqlpool`. Click `OK` to finish.
 
-Update: The emailing system setup using JNDI via the GlassFish admin console.
+Update: The email system setup using JNDI via the GlassFish admin console.
 
 1. Click on the JavaMail Sessions on the left-side of the admin console and then click on `New…`.
 2. Set the following Properties to the corresponding values:

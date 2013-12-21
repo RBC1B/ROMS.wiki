@@ -95,7 +95,7 @@ Like the previous two subsections, image support in Edifice is carried out by us
     *  Status: Set to Enabled.
 4. In the Additional Properties table at the bottom, click `Add Property` and set the following values:
     *  Name: `images.directory`
-    *  Value: Type in the absolute path to your images folder from your root. e.g. if your images folder was in `/opt/glassfish3/glassfish/domains/domain1/images` then you must type: `/opt/glassfish3/glassfish/domains/domain1/images/` as the value. NOTE: **The directory must end with a forward slash (/)** if you are using a Linux or a Mac, **or a backslash (\)** if you are using a Windows machine. e.g.
+    *  Value: Type in the absolute path to your images folder from your root. e.g. if your images folder was in `/opt/glassfish3/glassfish/domains/domain1/images` then you must type: `/opt/glassfish3/glassfish/domains/domain1/images/` as the value. NOTE: **The directory must end with a forward slash /** if you are using a Linux or a Mac, **or a backslash \** if you are using a Windows machine. e.g.
 
        Typical Linux: `/usr/local/glassfish3/glassfish/domains/domain1/images/`
 

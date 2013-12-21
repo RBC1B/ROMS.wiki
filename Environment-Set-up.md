@@ -84,11 +84,13 @@ The organisation and licence (MIT) are built into the maven configuration; Netbe
 
 ### Image directory support
 
-Like the previous two subsections, image support in Edifice is carried out by use of a JNDI lookup of the directory in which the JPEG images are stored. To do this, you need to create a folder or directory somewhere on your computer where you can store these images. You can choose to create a folder or directory (folder name can be: `images`) within your GlassFish folder. But, make a note of it's absolute path. Then, you must log into the GlassFish Admin Console (localhost:4848)
+Like the previous two subsections, image support in Edifice is carried out by use of a JNDI lookup of the directory in which the JPEG images are stored. To do this, please follow these steps: 
 
-1. On the left-hand side of the admin console, Choose `Resources->JNDI->Custom JNDI`.
-2. Click the `New` button to create a new JNDI resource.
-3. Set the following properties to the corresponding values:
+1. Create a folder or directory somewhere on your computer where you can store these images. You can choose to create a folder or directory (e.g. `images`) within your GlassFish folder. But, please make a note of it's absolute path.
+2. Log into the GlassFish Admin console (localhost:4848).
+3. On the left-hand side of the admin console, Choose `Resources->JNDI->Custom JNDI`.
+4. Click the `New` button to create a new JNDI resource.
+5. Set the following properties to the corresponding values:
     *  JDNI Name: `jndi/_images_directory`
     *  Resource Type: `java.util.Properties`
     *  Factory class: (Should pre-fill itself once the Resource Type has been set) `org.glassfish.resources.custom.factory.PropertiesFactory`
@@ -102,5 +104,5 @@ Like the previous two subsections, image support in Edifice is carried out by us
        Typical Mac: `/Applications/NetBeans/glassfish-3.1.2.2/glassfish/domains/domain1/images/`
 
        Typical Windows: `C:\Users\RodneyMackay\glassfish3\glassfish\domains\domain1\images\`
-5. Hit the `Save` button.
-6. Restart your GlassFish server.
+6. Hit the `Save` button.
+7. Restart your GlassFish server.

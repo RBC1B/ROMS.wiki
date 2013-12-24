@@ -86,23 +86,23 @@ The organisation and licence (MIT) are built into the maven configuration; Netbe
 
 Like the previous two subsections, image support in Edifice is carried out by use of a JNDI lookup of the directory in which the JPEG images are stored. To do this, please follow these steps: 
 
-1. Create a folder or directory somewhere on your computer where you can store these images. You can choose to create a folder or directory (e.g. `images`) within your GlassFish folder. But, please make a note of it's absolute path.
+1. Create a folder or directory somewhere on your computer where you can store these images. You can choose to create a folder or directory (e.g. `volunteer_images`) within your GlassFish folder. But, please make a note of it's absolute path.
 2. Log into the GlassFish Admin console (localhost:4848).
 3. On the left-hand side of the admin console, Choose `Resources->JNDI->Custom JNDI`.
 4. Click the `New` button to create a new JNDI resource.
 5. Set the following properties to the corresponding values:
-    *  JDNI Name: `jndi/_images_directory`
+    *  JDNI Name: `jndi/_images_directories`
     *  Resource Type: `java.util.Properties`
     *  Factory class: (Should pre-fill itself once the Resource Type has been set) `org.glassfish.resources.custom.factory.PropertiesFactory`
     *  Status: Set to Enabled.
 4. In the Additional Properties table at the bottom, click `Add Property` and set the following values:
-    *  Name: `images.directory`
-    *  Value: Type in the absolute path to your images folder from your root. e.g. if your images folder was in `/opt/glassfish3/glassfish/domains/domain1/images` then you must type: `/opt/glassfish3/glassfish/domains/domain1/images/` as the value. NOTE: **The directory must end with a forward slash /** if you are using a Linux or a Mac, **or a backslash \** if you are using a Windows machine. e.g.
+    *  Name: `volunteer.images.directory`
+    *  Value: Type in the absolute path to your images folder from your root. e.g. if your images folder was in `/opt/glassfish3/glassfish/domains/domain1/volunteer_images` then you must type: `/opt/glassfish3/glassfish/domains/domain1/volunteer_images/` as the value. NOTE: **The directory must end with a forward slash /** if you are using a Linux or a Mac, **or a backslash \** if you are using a Windows machine. e.g.
 
-       Typical Linux: `/usr/local/glassfish3/glassfish/domains/domain1/images/`
+       Typical Linux: `/usr/local/glassfish3/glassfish/domains/domain1/volunteer_images/`
 
-       Typical Mac: `/Applications/NetBeans/glassfish-3.1.2.2/glassfish/domains/domain1/images/`
+       Typical Mac: `/Applications/NetBeans/glassfish-3.1.2.2/glassfish/domains/domain1/volunteer_images/`
 
-       Typical Windows: `C:\Users\RodneyMackay\glassfish3\glassfish\domains\domain1\images\`
+       Typical Windows: `C:\Users\RodneyMackay\glassfish3\glassfish\domains\domain1\volunteer_images\`
 6. Hit the `Save` button.
 7. Restart your GlassFish server.

@@ -49,7 +49,7 @@ The organisation and licence (MIT) are built into the maven configuration; Netbe
 6. On the left side of the Admin Console under Common Tasks: Choose `Resources->JDBC->Connection Pools`. In the main panel, click `New`.
 7. The name of the JDBC connection Pool is: `mysqlpool`. The Resource Type: `javax.sql.DataSource` (from the Drop-down menu) and the Database Vendor: `MySql`. After this, click: `Next`.
 8. Check the 'Ping Enabled' check-box. 
-9. Set Additional Properties as follows: 
+9. Set Additional Properties as follows as name-value pairs: 
     * URL: `jdbc:mysql://localhost:3306/ROMS`
     * User: Username that you set for your MySQL server instance, e.g. root
     * Password: Password of the username given in the 'User' property above.

@@ -62,7 +62,7 @@ The organisation and licence (MIT) are built into the maven configuration; Netbe
 
 ### Email support
 
-1. Click on the JavaMail Sessions on the left-side of the admin console and then click on `New…`.
+1. Click on the `JavaMail Sessions` on the left-side of the admin console and then click on `New…`.
 2. Set the following Properties to the corresponding values:
     *  JNDI Name: `mail/EdificeMail`
     *  Mail Host: `smtp.gmail.com`

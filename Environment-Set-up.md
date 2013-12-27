@@ -74,7 +74,7 @@ The organisation and licence (MIT) are built into the maven configuration; Netbe
     *  Store Protocol class: `com.sun.mail.imap.IMAPSTore`
     *  Transport Protocol: `smtp`
     *  Transport Protocol Class: `com.sun.mail.smtp.SMTPTransport`
-3. Add the additional properties by clicking on the "Add Property" button:
+3. Add the additional properties by clicking on the "Add Property" button. These are name-value pairs:
     *  mail.smtp.socketFactory.class: `javax.net.ssl.SSLSocketFactory`
     *  mail.smtp.password: the password for the gmail account
     *  mail.smtp.auth: `true`

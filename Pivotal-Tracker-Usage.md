@@ -4,6 +4,7 @@
 * [Developing a Story](#wiki-developing-a-story)
 * [Testing a Story](#wiki-testing-a-story)
 * [Signing Off a Story](#wiki-signing-off-a-story)
+* [Raising and Fixing Bugs](#wiki-raisinga-and-fixing-bugs)
 
 ***
 
@@ -92,3 +93,36 @@ At this point, if there are failures, the click the **Rejected** button, otherwi
 Once testing is complete, the story should go back to the person who wrote it. This is their last chance to make sure their acceptance criteria has not been misinterpreted. If all is good, click the **Accepted** button - the story is now marked as completed.
 
 See also the [Pivotal Tracker Help](https://www.pivotaltracker.com/help/gettingstarted) for the story workflow.
+
+## Raising and Fixing Bugs
+
+If a failure (similar to the ones that would result in a story fail) is found when there is no open story (i.e. not in dev or testing) which we can pin it to, we should raise a bug. If there is an open story, it should be added as a failure task on the story.
+
+A bug should:
+* Document a single fail case - similar to a fail task on a story under test.
+* Be something that is not working/looking as has been previously specified. If no story has ever been written to ask for that functionality it is not a bug - a new story should be created and go through the usual review process.
+
+
+### Raising Bugs 
+
+A bug does not need to follow the same conventions as a story, since the reason for having it work that way has already been documented in the original story. 
+
+If applicable, you might want to recreate it yourself so you are clear on what exactly you did to get it to fail.
+
+The features are:
+* A descriptive title.
+** Good: "The volunteer create button is missing"
+** Bad: "Bug" or "Not working"
+* A description of the problem
+** What steps the developer should take to recreate it - don't assume the developer knows what you are talking about. This might include exact values entered into a form.
+** What happened, what you expected to happen.
+** Full urls of failing pages. If it is a broken link, the url of the page that linked to it.
+** Full text of any error page. It may be gibberish to you, but the screeds of text can be essential to the developer.
+* Attach screenshots if it helps to clarify layout issues.
+
+### Fixing Bugs
+
+As per story development, mark it as in development. Generally, if the bug is for a single failure there is no need to do any task breakdown.
+
+If you are unable to recreate the bug, or explain how it happened, try to get in contact with the bug raiser to see if there is any more information they may have to help.
+

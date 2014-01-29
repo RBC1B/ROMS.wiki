@@ -1,9 +1,11 @@
 [Pivotal Tracker Project Page](https://www.pivotaltracker.com/projects/733829) 
 
-[Story Definitions](#wiki-story-definitions)
-[Developing a Story](#wiki-developing-a-story)
-[Testing a Story](#wiki-testing-a-story)
-[Signing Off a Story](#wiki-signing-off-a-story)
+* [Story Definitions](#wiki-story-definitions)
+* [Developing a Story](#wiki-developing-a-story)
+* [Testing a Story](#wiki-testing-a-story)
+* [Signing Off a Story](#wiki-signing-off-a-story)
+
+***
 
 ## Story Definitions
 

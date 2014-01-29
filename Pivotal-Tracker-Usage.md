@@ -4,7 +4,7 @@
 * [Developing a Story](#wiki-developing-a-story)
 * [Testing a Story](#wiki-testing-a-story)
 * [Signing Off a Story](#wiki-signing-off-a-story)
-* [Raising and Fixing Bugs](#wiki-raisinga-and-fixing-bugs)
+* [Raising and Fixing Bugs](#wiki-raising-and-fixing-bugs)
 
 ***
 

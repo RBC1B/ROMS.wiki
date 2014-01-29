@@ -1,5 +1,10 @@
 [Pivotal Tracker Project Page](https://www.pivotaltracker.com/projects/733829) 
 
+[Story Definitions](#wiki-story-definitions)
+[Developing a Story](#wiki-developing-a-story)
+[Testing a Story](#wiki-testing-a-story)
+[Signing Off a Story](#wiki-signing-off-a-story)
+
 ## Story Definitions
 
 The title should be in the format "As a {role} I would like {requirement} so that {reason}."
@@ -85,4 +90,3 @@ At this point, if there are failures, the click the **Rejected** button, otherwi
 Once testing is complete, the story should go back to the person who wrote it. This is their last chance to make sure their acceptance criteria has not been misinterpreted. If all is good, click the **Accepted** button - the story is now marked as completed.
 
 See also the [Pivotal Tracker Help](https://www.pivotaltracker.com/help/gettingstarted) for the story workflow.
-

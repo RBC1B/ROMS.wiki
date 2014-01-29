@@ -111,13 +111,13 @@ If applicable, you might want to recreate it yourself so you are clear on what e
 
 The features are:
 * A descriptive title.
-** Good: "The volunteer create button is missing"
-** Bad: "Bug" or "Not working"
+ * Good: "The volunteer create button is missing"
+ * Bad: "Bug" or "Not working"
 * A description of the problem
-** What steps the developer should take to recreate it - don't assume the developer knows what you are talking about. This might include exact values entered into a form.
-** What happened, what you expected to happen.
-** Full urls of failing pages. If it is a broken link, the url of the page that linked to it.
-** Full text of any error page. It may be gibberish to you, but the screeds of text can be essential to the developer.
+ * What steps the developer should take to recreate it - don't assume the developer knows what you are talking about. This might include exact values entered into a form.
+ * What happened, what you expected to happen.
+ * Full urls of failing pages. If it is a broken link, the url of the page that linked to it.
+ * Full text of any error page. It may be gibberish to you, but the screeds of text can be essential to the developer.
 * Attach screenshots if it helps to clarify layout issues.
 
 ### Fixing Bugs

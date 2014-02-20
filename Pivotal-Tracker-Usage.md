@@ -60,7 +60,9 @@ To start, click the **Deliver** Button, then start the review.
 
 ### Functional review
 
-Confirm each of the acceptance criteria has been met
+First, read over the story to make sure you understand it. If there are things you are not clear on, speak to the person who wrote the story to clarify the acceptance criteria. However, this is generally not the time to change the acceptance criteria. If there are gaps big enough to make the functionality unusable (that the story owner and developer have both missed), both should be involved in the conversation before raising any additional tasks. The usual course is to test the story as the acceptance criteria specifies and a future story will be created to add to or improve the functionality.
+
+Next, confirm each of the acceptance criteria has been met.
 
 Put yourself in the shoes of a user:
 * The daft user: is there anything about the page that is confusing or unexpected?
@@ -71,7 +73,7 @@ Put yourself in the shoes of a user:
  * Can you break security restrictions that may apply?
  * Can you click around enough that the application goes into an invalid state?
 
-For each failure found, create a task in pivotal tracker so it can be recorded and fixed.
+For each failure found, create a task (note: not a comment) in pivotal tracker so it can be recorded and fixed.
 
 ### Code Review
 
@@ -125,4 +127,3 @@ The features are:
 As per story development, mark it as in development. Generally, if the bug is for a single failure there is no need to do any task breakdown.
 
 If you are unable to recreate the bug, or explain how it happened, try to get in contact with the bug raiser to see if there is any more information they may have to help.
-

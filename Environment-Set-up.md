@@ -122,12 +122,12 @@ iv. Click on the "Add Property" to add the properties described below.
 To access these properties, simply use the following code:
 
     In your code's properties/attributes:
-    _@Resource(name = "edificeProperty")_
-    _private Properties edificeProperty;_
+    @Resource(name = "edificeProperty")
+    private Properties edificeProperty;
 
    Then, in your code:
 
-   _String prop = edificeProperty.getProperty("Name of property");_
+   String prop = edificeProperty.getProperty("Name of property");
 
 Obviously, you should include checks to see if it is set or not.
 

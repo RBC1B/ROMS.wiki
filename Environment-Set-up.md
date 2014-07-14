@@ -132,7 +132,7 @@ To access these properties, simply use the following code:
 
 Obviously, you should include checks to see if it is set or not.
 
-The following Properties need to be defined:
+The following Properties are used in the application:
 
 **edifice.url**
 

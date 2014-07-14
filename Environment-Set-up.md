@@ -126,6 +126,7 @@ To access these properties, simply use the following code:
     _private Properties edificeProperty;_
 
    Then, in your code:
+
    _String prop = edificeProperty.getProperty("Name of property");_
 
 Obviously, you should include checks to see if it is set or not.

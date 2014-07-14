@@ -120,6 +120,7 @@ iii.      Status: Enabled
 iv. Click on the "Add Property" to add the properties described below.
 
 To access these properties, simply use the following code:
+
     In your code's properties/attributes:
     _@Resource(name = "edificeProperty")_
     _private Properties edificeProperty;_

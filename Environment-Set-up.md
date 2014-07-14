@@ -135,8 +135,10 @@ The following Properties need to be defined:
 
 **edifice.url**
 Description: This is the URL used to access the server. The reason for this is that the GlassFish server only listens on localhost. Using HTTP Request object to retrieve the URL will result in "http://localhost:8080" or whatever the GlassFish server listens on. On local, i.e. your, development server, you can leave it out. On external dev/production servers, it needs to be set to "https://edifice.rbc-lhc.org.uk:9443" for development server and "https://edifice.rbc-lhc.org.uk" for production server.
+
 Example: http://localhost:8080
 
 **security.salt**
 Description: This is the initial security salt used to create security tokens/hash. If this is left out, a default security salt is used. However, this should be set on both development and production server, and should be different, random and changed on a regular interval.
+
 Example: sdlkfjitu8bndlkjdfs901 but **please do not use this on any development or production servers.**

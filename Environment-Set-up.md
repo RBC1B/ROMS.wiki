@@ -106,3 +106,21 @@ Like the previous two subsections, image support in Edifice is carried out by us
        Typical Windows: `C:\Users\RodneyMackay\glassfish3\glassfish\domains\domain1\volunteer_images\`
 6. Hit the `Save` button.
 7. Restart your GlassFish server.
+
+### System Properties Settings
+Certain properties are need to be defined using JNDI that the application server can use to lookup. These properties are defined below.
+
+To set-up the JNDI Custom Resource, using the GlassFish administration console:
+1. Navigate to JNDI -> Custom Resource page.
+2. Click on the new button and define the following:
+     JNDI Name: jndi/_edifice_property
+     Resource Type: java.util.Properties
+     Status: Enabled
+3. Click on the "Add Property" to add the properties described below.
+
+The following Properties need to be defined:
+**edifice.url**
+Description: This is the URL used to access the server. The reason for this is that the GlassFish server only listens on localhost. Using HTTP Request object to retrieve the URL will result in "http://localhost:8080" or whatever the GlassFish server listens on. On local, i.e. your, development server, you can leave it out. On external dev/production servers, it needs to be set to "https://edifice.rbc-lhc.org.uk:9443" for development server and "https://edifice.rbc-lhc.org.uk" for production server.
+
+**security.salt**
+Description: This is the initial security salt used to create security tokens/hash. If this is left out, a default security salt is used. However, this should be set on both development and production server, and should be different, random and changed on a regular interval.

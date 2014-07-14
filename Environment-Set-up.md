@@ -108,7 +108,7 @@ Like the previous two subsections, image support in Edifice is carried out by us
 7. Restart your GlassFish server.
 
 ### System Properties Settings
-Certain properties are need to be defined using JNDI that the application server can use to lookup. These properties are defined below.
+Certain properties need to be defined using JNDI that the application server can use to lookup. These properties are defined below.
 
 To set-up the JNDI Custom Resource, using the GlassFish administration console:
 1. Navigate to JNDI -> Custom Resource page.
@@ -117,6 +117,16 @@ To set-up the JNDI Custom Resource, using the GlassFish administration console:
      Resource Type: java.util.Properties
      Status: Enabled
 3. Click on the "Add Property" to add the properties described below.
+
+To access these properties, simply use the following code:
+    In your code's properties/attributes:
+    _@Resource(name = "edificeProperty")_
+    _private Properties edificeProperty;_
+
+   Then, in your code:
+   _String prop = edificeProperty.getProperty("Name of property");_
+
+Obviously, you should include checks to see if it is set or not.
 
 The following Properties need to be defined:
 **edifice.url**

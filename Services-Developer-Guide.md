@@ -90,8 +90,24 @@ The controller names, daos and jsp files should reflect the uri naming.
 * [Model-View-Controller (MVC) framework](http://static.springsource.org/spring/docs/3.0.x/reference/mvc.html)
 * [Authentication and authorisation](http://static.springsource.org/spring-security/site/docs/3.1.x/reference/springsecurity.html)
 
+### Using JEE properties in GlassFish and Spring
+
+Create a JNDI custom property/resource in GlassFish, e.g. `jndi/_edifice_property`. Then, make sure that we can access that property in our Spring _applicationContext.xml_:
+
+`<jee:jndi-lookup id="edificeProperty" jndi-name="jndi/_edifice_property" resource-ref="true" />`
+To access these properties, simply use the following code:
+
+    In your code's properties/attributes:
+    @Resource(name = "edificeProperty")
+    private Properties edificeProperty;
+
+   Then, in your code:
+
+   ``String prop = edificeProperty.getProperty("Name of property");``
+
+Obviously, you should include checks to see if it is set or not.
+
 ### Further background reading
 
 * [HTTP](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol). Specifically, understanding the request methods and the response codes.
 * [Post/Redirect/Get](http://en.wikipedia.org/wiki/Post/Redirect/Get) used to prevent multiple form submissions.
-

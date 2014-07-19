@@ -120,17 +120,7 @@ To set-up the JNDI Custom Resource, using the GlassFish administration console:
    * Status: Enabled
    * Click on the "Add Property" to add the properties described below.
 
-To access these properties, simply use the following code:
 
-    In your code's properties/attributes:
-    @Resource(name = "edificeProperty")
-    private Properties edificeProperty;
-
-   Then, in your code:
-
-   ``String prop = edificeProperty.getProperty("Name of property");``
-
-Obviously, you should include checks to see if it is set or not.
 
 The following Properties are used in the application:
 

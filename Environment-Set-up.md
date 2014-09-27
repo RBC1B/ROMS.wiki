@@ -46,15 +46,14 @@ In the Properties panel you'll see a path to the database. Click on the button w
 
 Then, open a Terminal or Command Prompt window and type `Source` and paste the path. Do this for each database. The databases need to be updated in a specific order as below:
 
-1. 000
-2. 001
-3. 001-dummy
-4. 002
-5. 003
-6. 003-dummy
-7. 003-cleanup
-8. 004
-9. 004-dummy
+1. 001
+2. 001-dummy
+3. 002
+4. 003
+5. 003-dummy
+6. 003-cleanup
+7. 004
+8. 004-dummy
 
 ## Glassfish
 

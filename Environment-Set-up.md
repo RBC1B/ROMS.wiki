@@ -36,6 +36,19 @@ The organisation and licence (MIT) are built into the maven configuration; Netbe
    * Run the database schema creation script using: `mysql --user root --password < \path\to\rbc1b\roms\database\001.sql` and enter the root password.
    * Optionally populate some dummy data using `mysql --user root --password < \path\to\rbc1b\roms\database\001-dummy.sql` and enter the root password.
 
+### Database Cleanup
+
+When databases are updated they need to be updated on your local environment. Databases need to be updated in a specific order as below:
+* 000
+* 001
+* 001-dummy
+* 002
+* 003
+* 003-dummy
+* 003-cleanup
+* 004
+* 004-dummy
+
 ## Glassfish
 
 [Glassfish](http://glassfish.java.net/) is our web application server. We need to configure our database connection using [JDBC](http://infolab.stanford.edu/~ullman/fcdb/oracle/or-jdbc.html) though [JNDI] (http://www.javaworld.com/jw-01-2000/jw-01-howto.html).

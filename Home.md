@@ -4,6 +4,10 @@ Regional Building Committee (RBC) Online Management System for Construction
 
 This is a web based volunteer and project management tool used by the RBC.
 
+## Changes since September 2014
+
+[Please see changes to September 2014](https://github.com/RBC1B/ROMS/wiki/Updates-27th-September-2014)
+
 ## Developer Guide
 
 * Introduction to RBC LHC IT DEV

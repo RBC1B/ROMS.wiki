@@ -38,9 +38,11 @@ The organisation and licence (MIT) are built into the maven configuration; Netbe
 
 ### Database Cleanup
 
+Databases are periodically updated by developers to enable more functionality to work with ROMS and to add new dummy content. 
+
 When databases are updated they need to be updated on your local environment. to do this you need to locate the files on your hard drive. You can do this in NetBeans by going to FILES > ROMS > Database and right-clicking, then Properties. 
 
-In the Properties panel you'll see a path to the database. Click on the button with three dots (...) to copy the path, which looks something like "/Users/you/NetBeansProjects/ROMS/database/000.sql".
+In the Properties panel you'll see a path to the database. Click on the button with three dots (...) to copy the path, which looks something like `/Users/you/NetBeansProjects/ROMS/database/000.sql`.
 
 Then, open a Terminal or Command Prompt window and type `Source` and paste the path. Do this for each database. The databases need to be updated in a specific order as below:
 

@@ -54,6 +54,7 @@ Then, open a Terminal or Command Prompt window and type `Source` and paste the p
 6. 003-cleanup
 7. 004
 8. 004-dummy
+9. 005
 
 ## Glassfish
 

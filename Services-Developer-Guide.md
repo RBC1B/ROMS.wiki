@@ -31,7 +31,7 @@ The controller class controls the methods of interacting with a specific resourc
 Points to note:
 
 * `@Controller` annotation - required for the spring framework to create an instance of the object when the servlet container (glassfish) starts up.
-* `@RequestMapping` annotation - requred to set up the uri mapping. It is expected that every class will have a class level annotation, e.g. `@RequestMapping("/widgets")`, then method level ones for list display, specific instance display, etc. The `@PathVariable` annotation is used to match variables defined in the request path to method arguments.
+* `@RequestMapping` annotation - required to set up the URI mapping. It is expected that every class will have a class level annotation, e.g. `@RequestMapping("/widgets")`, then method level ones for list display, specific instance display, etc. The `@PathVariable` annotation is used to match variables defined in the request path to method arguments.
 * `@Autowired` annotations, used on any injected dependencies, like the DAO.
 * `@PreAuthorize` annotations, used on each routing method. This is picked up the by the spring security implementation to block users whose ACL does not permit them to see/edit the resource
 * `@Transactional` annotations, used on each routing method. This is picked up by the spring transactional implementation to determine if the change requires data to be read or changed.
@@ -58,13 +58,15 @@ To interact with widgets:
 
 Urls should use dash separated names, e.g. /green-widgets/.
 
+By following this pattern, we create an API that could be deemed as "REST-like".
+
 ### Packages and classes
 
 The controller names, daos and jsp files should reflect the uri naming.
 
 * **Package**: uk.org.rbc1b.roms.controller.widget (note: singular widget)
 * **Controller**: WidgetsController - the controller class (plural name)
-* **DAO**: WidgetDao, HibernateWidgetDao - the dao interface and implementation (singular name, reflecting database tables and mapped objects)
+* **DAO**: WidgetDao, HibernateWidgetDao - the DAO interface and implementation (singular name, reflecting database tables and mapped objects)
 
 ### Views
 

@@ -44,6 +44,8 @@ When databases are updated they need to be updated on your local environment. to
 
 In the Properties panel you'll see a path to the database. Click on the button with three dots (...) to copy the path, which looks something like `/Users/you/NetBeansProjects/ROMS/database/000.sql`.
 
+First, log in to Mysql by typing mysql -u root -p , press Enter and type your MySQL password.
+
 Then, open a Terminal or Command Prompt window and type `Source` and paste the path. Do this for each database. The databases need to be updated in a specific order as below:
 
 1. 001
